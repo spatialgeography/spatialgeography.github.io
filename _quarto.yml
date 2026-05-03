@@ -14,7 +14,7 @@ website:
       This content is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>
     center: |
       &copy; 2026 <a href="https://pulakeshpradhan.github.io/">Pulakesh Pradhan</a><br>
-      Last Updated: May 02, 2026
+      Last Updated: May 03, 2026
 
     right: |
       [<i class="bi bi-youtube"></i> YouTube](https://www.youtube.com/@SpatialGeography)
@@ -40,6 +40,9 @@ format:
     breadcrumbs: true
     link-external-newwindow: true
     link-external-icon: true
+    include-after-body:
+      - print.html
+      - visitor-map.html
     other-links:
       - text: Print / Save as PDF
         icon: printer

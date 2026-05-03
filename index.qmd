@@ -1,77 +1,81 @@
 ---
-title: "Spatial Geography Notes Index"
+title: "Geography"
 ---
 
-# Physical Geography
+Welcome to **Geography OpenCourseWare** — a curated, open-access platform designed to help you master the full breadth of geographical knowledge. Our content is aligned with the **NEP-2020 Undergraduate Curriculum** and serves as a comprehensive resource for **UG, PG, UGC NET, SET, CUET**, and other competitive examinations.
 
-{{< include Physical-Geography-Geomorphology.qmd >}}
+## Quick Reference
 
-{{< include Climatology.qmd >}}
+* [Geography in News](Geography-in-News.qmd)
+* [Theories, Models, Books & Concepts](Theories-and-Models.qmd) <sup>**<span style="color:red">Updated</span>**</sup>
+* [Interactive Knowledge Graph](Knowledge-Graph.qmd) <span style="font-size: 0.7em; vertical-align: super; color: #888;">graph</span>
 
-{{< include Oceanography.qmd >}}
+---
 
-{{< include Environmental-Geography-and-Biogeography.qmd >}}
+## Physical Geography
 
-# Human Geography
+* [Physical Geography / Geomorphology](Physical-Geography-Geomorphology.qmd)
 
-{{< include Population-Geography.qmd >}}
+* [Climatology](Climatology.qmd)
 
-{{< include Settlement-Geography.qmd >}}
+* [Oceanography](Oceanography.qmd)
 
-{{< include Economic-Geography.qmd >}}
+* [Environmental Geography and Biogeography](Environmental-Geography-and-Biogeography.qmd)
 
-{{< include Agricultural-Geography.qmd >}}
+## Human Geography
 
-{{< include Industrial-Geography.qmd >}}
+* [Population Geography](Population-Geography.qmd)
 
-{{< include Geography-of-Transport-and-Trade.qmd >}}
+* [Settlement Geography](Settlement-Geography.qmd)
 
-{{< include Regional-Development.qmd >}}
+* [Economic Geography](Economic-Geography.qmd)
 
-# Social and Political Geography
+* [Agricultural Geography](Agricultural-Geography.qmd)
 
-{{< include Cultural-&-Social-Geography.qmd >}}
+* [Industrial Geography](Industrial-Geography.qmd)
 
-{{< include Political-Geography.qmd >}}
+* [Geography of Transport and Trade](Geography-of-Transport-and-Trade.qmd)
 
-# Geographical Techniques & Thought
+* [Regional Development](Regional-Development.qmd)
 
-{{< include Geographic-Thought.qmd >}}
+## Social and Political Geography
 
-{{< include Geographical-Techniques-Cartography-and-Geo-Spatial-Techniques.qmd >}}
+* [Cultural & Social Geography](Cultural-&-Social-Geography.qmd)
 
-{{< include Remote-Sensing-and-GIS-Advanced.qmd >}}
+* [Political Geography](Political-Geography.qmd)
 
-{{< include Geospatial-Modelling,-AI-and-Machine-Learning.qmd >}}
+## Geographical Techniques & Thought
 
-{{< include Research-Methodology.qmd >}}
+* [Geographic Thought](Geographic-Thought.qmd)
 
-# Applied Geography & Regional Studies
+* [Geographical Techniques / Cartography and Geo-Spatial Techniques](Geographical-Techniques-Cartography-and-Geo-Spatial-Techniques.qmd)
 
-{{< include Natural-Hazards-and-Disaster-Management.qmd >}}
+* [Remote Sensing and GIS _(Advanced)_](Remote-Sensing-and-GIS-Advanced.qmd)
 
-{{< include Natural-Resource-Management-and-Geoinformatics.qmd >}}
+* [Geospatial Modelling, AI and Machine Learning](Geospatial-Modelling,-AI-and-Machine-Learning.qmd)
 
-{{< include Human-Development-and-Sustainable-Development.qmd >}}
+* [Research Methodology](Research-Methodology.qmd)
 
-{{< include Geography-of-India.qmd >}}
+## Applied Geography & Regional Studies
 
-{{< include Geography-of-Odisha.qmd >}}
+* [Natural Hazards and Disaster Management](Natural-Hazards-and-Disaster-Management.qmd)
 
-# Previous Year Questions
+* [Natural Resource Management and Geoinformatics](Natural-Resource-Management-and-Geoinformatics.qmd)
 
-{{< include UGC-NET.qmd >}}
+* [Human Development and Sustainable Development](Human-Development-and-Sustainable-Development.qmd)
 
-{{< include CUET.qmd >}}
+* [Geography of India](Geography-of-India.qmd)
 
-{{< include Assistant-Professor.qmd >}}
+* [Geography of Odisha](Geography-of-Odisha.qmd)
 
-{{< include SET.qmd >}}
+## Previous Year Questions
 
-# Supplementary
+* [UGC NET Previous Year Questions](UGC-NET.qmd)
 
-{{< include Theories-and-Models.qmd >}}
+* [CUET Previous Year Questions](CUET.qmd)
 
-{{< include Geography-in-News.qmd >}}
+* [Assistant Professor Previous Year Questions](Assistant-Professor.qmd)
 
-{{< include Knowledge-Graph.qmd >}}
+* [SET Previous Year Questions](SET.qmd)
+
+
