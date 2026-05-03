@@ -323,7 +323,7 @@ title: "Theories and Models in Geography"
 | Ravenstein | Laws of Migration |
 | Zelinsky | Mobility Transition Model |
 | Kant | Gaseous Hypothesis (गैसीय परिकल्पना) |
-| Laplace | Nebular Hypothesis (निहारिका परिकल्पना); Dynamical Theory (गतिक सिद्धांत) of [Tides](../Notes/oce-tides.md) |
+| Laplace | Nebular Hypothesis (निहारिका परिकल्पना); Dynamical Theory (गतिक सिद्धांत) of [Tides](Notes/oce-tides.md) |
 | Chamberlin & Moulton | Planetesimal Hypothesis (ग्रहाणु परिकल्पना) |
 | James Jeans & Jeffreys | Tidal Hypothesis (ज्वारीय परिकल्पना) |
 | Russell | Binary Star Hypothesis (द्वैतवादी तारा परिकल्पना) |
@@ -334,7 +334,7 @@ title: "Theories and Models in Geography"
 | Jeffreys | Thermal Contraction Theory (तापीय संकुचन सिद्धांत) |
 | Joly | Radioactive Theory |
 | R. A. Daly | Sliding Continent Theory (महाद्वीपीय फिसलन सिद्धांत) |
-| Isaac Newton | Equilibrium Theory (संतुलन सिद्धांत) of [Tides](../Notes/oce-tides.md) |
+| Isaac Newton | Equilibrium Theory (संतुलन सिद्धांत) of [Tides](Notes/oce-tides.md) |
 | William Whewell | Progressive Wave Theory (प्रगामी तरंग सिद्धांत) |
 | G. B. Airy | Canal Theory (नहर सिद्धांत); [Isostasy](Physical-Geography-Geomorphology.html#isostasy-airy-pratt-hypotheses) (Airy’s Hypothesis) |
 | R. A. Harris | Stationary Wave Theory (अप्रगामी तरंग सिद्धांत) |
