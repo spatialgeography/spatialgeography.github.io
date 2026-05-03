@@ -1,0 +1,68 @@
+# Population Geography
+
+{{< include Notes/pop-nature-scope.md >}}
+
+{{< include Notes/pop-census.md >}}
+
+{{< include Notes/pop-nfhs-nss.md >}}
+
+{{< include Notes/pop-vital-stats.md >}}
+
+{{< include Notes/pop-data-reliability.md >}}
+
+{{< include Notes/pop-balancing-equation.md >}}
+
+{{< include Notes/pop-distribution.md >}}
+
+{{< include Notes/pop-distribution-factors.md >}}
+
+{{< include Notes/pop-growth-measures.md >}}
+
+{{< include Notes/pop-world-growth-history.md >}}
+
+{{< include Notes/pop-doubling-time.md >}}
+
+{{< include Notes/pop-demographic-transition.md >}}
+
+{{< include Notes/pop-malthus.md >}}
+
+{{< include Notes/pop-sadler-ricardo.md >}}
+
+{{< include Notes/pop-optimum.md >}}
+
+{{< include Notes/pop-fertility.md >}}
+
+{{< include Notes/pop-fertility-patterns.md >}}
+
+{{< include Notes/pop-mortality.md >}}
+
+{{< include Notes/pop-mortality-patterns.md >}}
+
+{{< include Notes/pop-migration-types.md >}}
+
+{{< include Notes/pop-migration-models.md >}}
+
+{{< include Notes/pop-resource-regions.md >}}
+
+{{< include Notes/pop-age-structure.md >}}
+
+{{< include Notes/pop-sex-composition.md >}}
+
+{{< include Notes/pop-rural-urban-occupational.md >}}
+
+{{< include Notes/pop-education-literacy.md >}}
+
+{{< include Notes/pop-ageing.md >}}
+
+{{< include Notes/pop-child-sex-ratio.md >}}
+
+{{< include Notes/pop-hiv-aids.md >}}
+
+{{< include Notes/pop-policy-developed.md >}}
+
+{{< include Notes/pop-policy-india.md >}}
+
+{{< include Notes/pop-practical.md >}}
+
+{{< include Notes/pop-supplementary.md >}}
+

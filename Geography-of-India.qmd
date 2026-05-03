@@ -1,0 +1,80 @@
+# Geography of India
+
+{{< include Notes/india-physiography.md >}}
+
+{{< include Notes/india-himalayan-drainage.md >}}
+
+{{< include Notes/india-peninsular-drainage.md >}}
+
+{{< include Notes/india-watershed-interlinking.md >}}
+
+{{< include Notes/india-jet-streams-cryosphere.md >}}
+
+{{< include Notes/india-monsoon.md >}}
+
+{{< include Notes/india-climate-classification.md >}}
+
+{{< include Notes/india-seasonal-weather.md >}}
+
+{{< include Notes/india-soils.md >}}
+
+{{< include Notes/india-vegetation.md >}}
+
+{{< include Notes/india-water-resources.md >}}
+
+{{< include Notes/india-mineral-resources.md >}}
+
+{{< include Notes/india-marine-resources.md >}}
+
+{{< include Notes/india-pop-distribution.md >}}
+
+{{< include Notes/india-pop-growth-composition.md >}}
+
+{{< include Notes/india-pop-policies.md >}}
+
+{{< include Notes/india-agriculture-production.md >}}
+
+{{< include Notes/india-crop-regions-zones.md >}}
+
+{{< include Notes/india-agri-regional-variation.md >}}
+
+{{< include Notes/india-green-revolution.md >}}
+
+{{< include Notes/india-agri-factors.md >}}
+
+{{< include Notes/india-forestry-biosphere.md >}}
+
+{{< include Notes/india-industrial-development.md >}}
+
+{{< include Notes/india-industrial-regions.md >}}
+
+{{< include Notes/india-industrial-policies.md >}}
+
+{{< include Notes/india-major-industries.md >}}
+
+{{< include Notes/india-sez.md >}}
+
+{{< include Notes/india-railways.md >}}
+
+{{< include Notes/india-roadways.md >}}
+
+{{< include Notes/india-waterways-airways.md >}}
+
+{{< include Notes/india-ports-trade.md >}}
+
+{{< include Notes/india-trade.md >}}
+
+{{< include Notes/india-regional-planning.md >}}
+
+{{< include Notes/india-panchayat-watershed.md >}}
+
+{{< include Notes/india-globalisation.md >}}
+
+{{< include Notes/india-federalism-states.md >}}
+
+{{< include Notes/india-boundaries.md >}}
+
+{{< include Notes/india-natural-disasters.md >}}
+
+{{< include Notes/india-supplementary.md >}}
+

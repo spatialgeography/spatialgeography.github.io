@@ -1,0 +1,40 @@
+# Human Development and Sustainable Development
+
+{{< include Notes/hsd-development-pqli.md >}}
+
+{{< include Notes/hsd-hdi.md >}}
+
+{{< include Notes/hsd-dev-goals.md >}}
+
+{{< include Notes/hsd-sustainable-dev.md >}}
+
+{{< include Notes/hsd-sdgs-overview.md >}}
+
+{{< include Notes/hsd-localizing-sdgs.md >}}
+
+{{< include Notes/hsd-population-sdgs.md >}}
+
+{{< include Notes/hsd-global-health-sdgs.md >}}
+
+{{< include Notes/hsd-health-wellbeing.md >}}
+
+{{< include Notes/hsd-morbidity.md >}}
+
+{{< include Notes/hsd-who-icd.md >}}
+
+{{< include Notes/hsd-communicable-diseases.md >}}
+
+{{< include Notes/hsd-ncd.md >}}
+
+{{< include Notes/hsd-epidemiological-transition.md >}}
+
+{{< include Notes/hsd-health-policies-india.md >}}
+
+{{< include Notes/hsd-health-inequalities.md >}}
+
+{{< include Notes/hsd-india-sdg-health.md >}}
+
+{{< include Notes/hsd-practical.md >}}
+
+{{< include Notes/hsd-supplementary.md >}}
+

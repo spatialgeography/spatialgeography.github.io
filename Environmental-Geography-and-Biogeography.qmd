@@ -1,0 +1,80 @@
+# Environmental Geography and Biogeography
+
+{{< include Notes/envbio-environment.md >}}
+
+{{< include Notes/envbio-env-controls.md >}}
+
+{{< include Notes/envbio-ecosystem.md >}}
+
+{{< include Notes/envbio-ecosystem-structure.md >}}
+
+{{< include Notes/envbio-food-chain.md >}}
+
+{{< include Notes/envbio-food-web.md >}}
+
+{{< include Notes/envbio-trophic-levels.md >}}
+
+{{< include Notes/envbio-eco-pyramid.md >}}
+
+{{< include Notes/envbio-energy-flow.md >}}
+
+{{< include Notes/envbio-carbon-cycle.md >}}
+
+{{< include Notes/envbio-nitrogen-cycle.md >}}
+
+{{< include Notes/envbio-oxygen-cycle.md >}}
+
+{{< include Notes/envbio-biome-equatorial.md >}}
+
+{{< include Notes/envbio-biome-subtropical.md >}}
+
+{{< include Notes/envbio-biome-temperate.md >}}
+
+{{< include Notes/envbio-biome-polar.md >}}
+
+{{< include Notes/envbio-human-ecology.md >}}
+
+{{< include Notes/envbio-human-impacts.md >}}
+
+{{< include Notes/envbio-biogeography.md >}}
+
+{{< include Notes/envbio-eco-succession.md >}}
+
+{{< include Notes/envbio-evolution.md >}}
+
+{{< include Notes/envbio-extinction.md >}}
+
+{{< include Notes/envbio-dispersal.md >}}
+
+{{< include Notes/envbio-bio-regions.md >}}
+
+{{< include Notes/envbio-biodiversity-hotspots.md >}}
+
+{{< include Notes/envbio-india-hotspots.md >}}
+
+{{< include Notes/envbio-soil-cts.md >}}
+
+{{< include Notes/envbio-soil-horizons.md >}}
+
+{{< include Notes/envbio-soil-formation.md >}}
+
+{{< include Notes/envbio-soil-maturity.md >}}
+
+{{< include Notes/envbio-soil-climate-parent.md >}}
+
+{{< include Notes/envbio-env-ethics.md >}}
+
+{{< include Notes/envbio-env-hazards-1.md >}}
+
+{{< include Notes/envbio-env-hazards-2.md >}}
+
+{{< include Notes/envbio-national-policy.md >}}
+
+{{< include Notes/envbio-intl-treaties-1.md >}}
+
+{{< include Notes/envbio-intl-treaties-2.md >}}
+
+{{< include Notes/envbio-practical.md >}}
+
+{{< include Notes/envbio-supplementary.md >}}
+

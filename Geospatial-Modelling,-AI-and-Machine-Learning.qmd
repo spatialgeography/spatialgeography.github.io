@@ -1,0 +1,74 @@
+# Geospatial Modelling, AI and Machine Learning
+
+{{< include Notes/ml-spatial-modelling.md >}}
+
+{{< include Notes/ml-idw.md >}}
+
+{{< include Notes/ml-kriging.md >}}
+
+{{< include Notes/ml-spline.md >}}
+
+{{< include Notes/ml-spatial-regression.md >}}
+
+{{< include Notes/ml-logistic-regression.md >}}
+
+{{< include Notes/ml-agent-based.md >}}
+
+{{< include Notes/ml-fundamentals.md >}}
+
+{{< include Notes/ml-supervised.md >}}
+
+{{< include Notes/ml-unsupervised.md >}}
+
+{{< include Notes/ml-reinforcement.md >}}
+
+{{< include Notes/ml-random-forest.md >}}
+
+{{< include Notes/ml-svm.md >}}
+
+{{< include Notes/ml-decision-trees.md >}}
+
+{{< include Notes/ml-kmeans.md >}}
+
+{{< include Notes/ml-knn.md >}}
+
+{{< include Notes/ml-ann.md >}}
+
+{{< include Notes/ml-deep-learning.md >}}
+
+{{< include Notes/ml-pca-lda.md >}}
+
+{{< include Notes/ml-feature-selection.md >}}
+
+{{< include Notes/ml-model-evaluation.md >}}
+
+{{< include Notes/ml-auc-roc.md >}}
+
+{{< include Notes/ml-app-lulc.md >}}
+
+{{< include Notes/ml-app-flood.md >}}
+
+{{< include Notes/ml-app-landslide.md >}}
+
+{{< include Notes/ml-app-fire-species.md >}}
+
+{{< include Notes/ml-app-urban-growth.md >}}
+
+{{< include Notes/ml-big-data-hadoop.md >}}
+
+{{< include Notes/ml-spark.md >}}
+
+{{< include Notes/ml-spatial-indexing.md >}}
+
+{{< include Notes/ml-spatial-clustering.md >}}
+
+{{< include Notes/ml-iot-devices.md >}}
+
+{{< include Notes/ml-iot-protocols.md >}}
+
+{{< include Notes/ml-iot-gis.md >}}
+
+{{< include Notes/ml-practical.md >}}
+
+{{< include Notes/ml-supplementary.md >}}
+

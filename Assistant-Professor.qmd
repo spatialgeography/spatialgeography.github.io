@@ -1,0 +1,3 @@
+# Assistant Professor Previous Year Questions
+
+- [Assistant Professor 2026](PYQs/pyq-assistant-professor-2026.md)

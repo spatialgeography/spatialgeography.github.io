@@ -1,0 +1,3 @@
+# CUET Previous Year Questions
+
+- [CUET 2026](PYQs/pyq-cuet-2026.md)

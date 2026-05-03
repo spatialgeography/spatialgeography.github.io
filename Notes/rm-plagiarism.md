@@ -1,0 +1,11 @@
+# Plagiarism: Types, Detection & Academic Integrity
+
+![PT](https://placehold.co/600x400/2980b9/ffffff?text=PT)
+
+[Watch the Video ↗](https://www.youtube.com/@SpatialGeography?sub_confirmation=1)
+
+[Access the Presentation ↗](https://slides.new/)
+
+
+
+- Plagiarism: types (verbatim, mosaic, self-plagiarism); detection tools (Turnitin, iThenticate); academic integrity

@@ -1,0 +1,3 @@
+# SET Previous Year Questions
+
+- [SET 2026](PYQs/pyq-set-2026.md)

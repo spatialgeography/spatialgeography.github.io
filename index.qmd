@@ -1,0 +1,77 @@
+---
+title: "Spatial Geography Notes Index"
+---
+
+# Physical Geography
+
+{{< include Physical-Geography-Geomorphology.qmd >}}
+
+{{< include Climatology.qmd >}}
+
+{{< include Oceanography.qmd >}}
+
+{{< include Environmental-Geography-and-Biogeography.qmd >}}
+
+# Human Geography
+
+{{< include Population-Geography.qmd >}}
+
+{{< include Settlement-Geography.qmd >}}
+
+{{< include Economic-Geography.qmd >}}
+
+{{< include Agricultural-Geography.qmd >}}
+
+{{< include Industrial-Geography.qmd >}}
+
+{{< include Geography-of-Transport-and-Trade.qmd >}}
+
+{{< include Regional-Development.qmd >}}
+
+# Social and Political Geography
+
+{{< include Cultural-&-Social-Geography.qmd >}}
+
+{{< include Political-Geography.qmd >}}
+
+# Geographical Techniques & Thought
+
+{{< include Geographic-Thought.qmd >}}
+
+{{< include Geographical-Techniques-Cartography-and-Geo-Spatial-Techniques.qmd >}}
+
+{{< include Remote-Sensing-and-GIS-Advanced.qmd >}}
+
+{{< include Geospatial-Modelling,-AI-and-Machine-Learning.qmd >}}
+
+{{< include Research-Methodology.qmd >}}
+
+# Applied Geography & Regional Studies
+
+{{< include Natural-Hazards-and-Disaster-Management.qmd >}}
+
+{{< include Natural-Resource-Management-and-Geoinformatics.qmd >}}
+
+{{< include Human-Development-and-Sustainable-Development.qmd >}}
+
+{{< include Geography-of-India.qmd >}}
+
+{{< include Geography-of-Odisha.qmd >}}
+
+# Previous Year Questions
+
+{{< include UGC-NET.qmd >}}
+
+{{< include CUET.qmd >}}
+
+{{< include Assistant-Professor.qmd >}}
+
+{{< include SET.qmd >}}
+
+# Supplementary
+
+{{< include Theories-and-Models.qmd >}}
+
+{{< include Geography-in-News.qmd >}}
+
+{{< include Knowledge-Graph.qmd >}}

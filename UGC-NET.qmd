@@ -1,0 +1,3 @@
+# UGC NET Previous Year Questions
+
+- [UGC NET 2026](PYQs/pyq-ugcnet-2026.md)

@@ -1,0 +1,68 @@
+# Settlement Geography
+
+{{< include Notes/sett-rural-def.md >}}
+
+{{< include Notes/sett-rural-types.md >}}
+
+{{< include Notes/sett-rural-patterns.md >}}
+
+{{< include Notes/sett-rural-distribution.md >}}
+
+{{< include Notes/sett-rural-migration.md >}}
+
+{{< include Notes/sett-land-use-acquisition.md >}}
+
+{{< include Notes/sett-land-transactions.md >}}
+
+{{< include Notes/sett-origin-towns.md >}}
+
+{{< include Notes/sett-urban-developed.md >}}
+
+{{< include Notes/sett-urban-developing.md >}}
+
+{{< include Notes/sett-urban-growth-factors.md >}}
+
+{{< include Notes/sett-urban-structure-functions.md >}}
+
+{{< include Notes/sett-urban-concepts.md >}}
+
+{{< include Notes/sett-census-classification.md >}}
+
+{{< include Notes/sett-functional-classification.md >}}
+
+{{< include Notes/sett-city-types.md >}}
+
+{{< include Notes/sett-urban-hierarchy.md >}}
+
+{{< include Notes/sett-primate-rank-size.md >}}
+
+{{< include Notes/sett-cpt-christaller.md >}}
+
+{{< include Notes/sett-cpt-losch.md >}}
+
+{{< include Notes/sett-cbd-internal.md >}}
+
+{{< include Notes/sett-burgess-model.md >}}
+
+{{< include Notes/sett-hoyt-model.md >}}
+
+{{< include Notes/sett-harris-ullman-model.md >}}
+
+{{< include Notes/sett-periurban-fringe.md >}}
+
+{{< include Notes/sett-suburban-satellite.md >}}
+
+{{< include Notes/sett-social-segregation.md >}}
+
+{{< include Notes/sett-slums.md >}}
+
+{{< include Notes/sett-ghetto-gentrification.md >}}
+
+{{< include Notes/sett-informal-poverty.md >}}
+
+{{< include Notes/sett-urban-governance.md >}}
+
+{{< include Notes/sett-practical.md >}}
+
+{{< include Notes/sett-supplementary.md >}}
+

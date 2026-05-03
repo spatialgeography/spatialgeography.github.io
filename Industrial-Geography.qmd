@@ -1,0 +1,24 @@
+# Industrial Geography
+
+{{< include Notes/eco-industry-classification.md >}}
+
+{{< include Notes/eco-industry-location-factors.md >}}
+
+{{< include Notes/eco-weber-theory.md >}}
+
+{{< include Notes/eco-hoover-smith.md >}}
+
+{{< include Notes/eco-losch-theory.md >}}
+
+{{< include Notes/eco-pred-matrix.md >}}
+
+{{< include Notes/eco-world-industrial-regions.md >}}
+
+{{< include Notes/eco-sez-tech-parks.md >}}
+
+{{< include Notes/eco-globalisation-manufacturing.md >}}
+
+{{< include Notes/eco-tourism.md >}}
+
+{{< include Notes/eco-ict-knowledge.md >}}
+

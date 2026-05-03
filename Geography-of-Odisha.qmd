@@ -1,0 +1,48 @@
+# Geography of Odisha
+
+{{< include Notes/odisha-geology.md >}}
+
+{{< include Notes/odisha-physiography.md >}}
+
+{{< include Notes/odisha-climate.md >}}
+
+{{< include Notes/odisha-soils.md >}}
+
+{{< include Notes/odisha-vegetation.md >}}
+
+{{< include Notes/odisha-population.md >}}
+
+{{< include Notes/odisha-linguistic-rural-urban.md >}}
+
+{{< include Notes/odisha-cities-towns.md >}}
+
+{{< include Notes/odisha-folk-housing.md >}}
+
+{{< include Notes/odisha-migration.md >}}
+
+{{< include Notes/odisha-history-culture.md >}}
+
+{{< include Notes/odisha-odia-language.md >}}
+
+{{< include Notes/odisha-tribes.md >}}
+
+{{< include Notes/odisha-food-culture.md >}}
+
+{{< include Notes/odisha-cultural-regions.md >}}
+
+{{< include Notes/odisha-farming.md >}}
+
+{{< include Notes/odisha-industries.md >}}
+
+{{< include Notes/odisha-cottage-handicrafts.md >}}
+
+{{< include Notes/odisha-fisheries.md >}}
+
+{{< include Notes/odisha-aspirational-districts.md >}}
+
+{{< include Notes/odisha-disasters.md >}}
+
+{{< include Notes/odisha-disaster-management.md >}}
+
+{{< include Notes/odisha-supplementary.md >}}
+

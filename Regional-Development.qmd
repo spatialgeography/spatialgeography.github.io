@@ -1,0 +1,46 @@
+# Regional Development
+
+{{< include Notes/reg-typology.md >}}
+
+{{< include Notes/reg-delineation.md >}}
+
+{{< include Notes/reg-world-disparities.md >}}
+
+{{< include Notes/reg-growth-pole.md >}}
+
+{{< include Notes/reg-myrdal.md >}}
+
+{{< include Notes/reg-hirschman.md >}}
+
+{{< include Notes/reg-rostow.md >}}
+
+{{< include Notes/reg-friedmann.md >}}
+
+{{< include Notes/reg-export-base.md >}}
+
+{{< include Notes/reg-mishra.md >}}
+
+{{< include Notes/reg-dependency-theory.md >}}
+
+{{< include Notes/reg-economic-blocks.md >}}
+
+{{< include Notes/reg-social-movements.md >}}
+
+{{< include Notes/reg-five-year-plans.md >}}
+
+{{< include Notes/reg-irdp-panchayati.md >}}
+
+{{< include Notes/reg-cmd-watershed.md >}}
+
+{{< include Notes/reg-niti-aayog.md >}}
+
+{{< include Notes/reg-city-master-ncr.md >}}
+
+{{< include Notes/reg-decentralised-planning.md >}}
+
+{{< include Notes/reg-tribal-sub-plan.md >}}
+
+{{< include Notes/reg-practical.md >}}
+
+{{< include Notes/reg-supplementary.md >}}
+

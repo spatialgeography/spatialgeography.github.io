@@ -1,0 +1,20 @@
+# Geography of Transport and Trade
+
+{{< include Notes/eco-spatial-interaction.md >}}
+
+{{< include Notes/eco-connectivity.md >}}
+
+{{< include Notes/eco-gravity-model.md >}}
+
+{{< include Notes/eco-wto.md >}}
+
+{{< include Notes/eco-globalisation.md >}}
+
+{{< include Notes/eco-world-trade.md >}}
+
+{{< include Notes/eco-regional-trade.md >}}
+
+{{< include Notes/eco-practical.md >}}
+
+{{< include Notes/eco-supplementary.md >}}
+

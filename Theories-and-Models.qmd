@@ -1,0 +1,136 @@
+---
+title: "Theories and Models in Geography"
+---
+
+# Theories and Models
+
+## Physical Geography / Geomorphology
+
+{{< include Notes/pg-isostasy.md >}}
+
+{{< include Notes/pg-continental-drift.md >}}
+
+{{< include Notes/pg-plate-tectonics.md >}}
+
+{{< include Notes/pg-davis-cycle.md >}}
+
+{{< include Notes/pg-penck-cycle.md >}}
+
+{{< include Notes/pg-slope-theories.md >}}
+
+## Climatology
+
+{{< include Notes/clim-precipitation-theories.md >}}
+
+{{< include Notes/clim-milankovitch.md >}}
+
+## Environmental Geography and Biogeography
+
+{{< include Notes/envbio-trophic-levels.md >}}
+
+{{< include Notes/envbio-energy-flow.md >}}
+
+{{< include Notes/envbio-carbon-cycle.md >}}
+
+{{< include Notes/envbio-nitrogen-cycle.md >}}
+
+{{< include Notes/envbio-oxygen-cycle.md >}}
+
+## Population Geography
+
+{{< include Notes/pop-demographic-transition.md >}}
+
+{{< include Notes/pop-malthus.md >}}
+
+{{< include Notes/pop-sadler-ricardo.md >}}
+
+{{< include Notes/pop-optimum.md >}}
+
+{{< include Notes/pop-migration-models.md >}}
+
+## Settlement Geography
+
+{{< include Notes/sett-origin-towns.md >}}
+
+{{< include Notes/sett-primate-rank-size.md >}}
+
+{{< include Notes/sett-cpt-christaller.md >}}
+
+{{< include Notes/sett-cpt-losch.md >}}
+
+{{< include Notes/sett-burgess-model.md >}}
+
+{{< include Notes/sett-hoyt-model.md >}}
+
+{{< include Notes/sett-harris-ullman-model.md >}}
+
+{{< include Notes/sett-practical.md >}}
+
+## Agricultural Geography
+
+{{< include Notes/eco-von-thunen.md >}}
+
+## Industrial Geography
+
+{{< include Notes/eco-weber-theory.md >}}
+
+{{< include Notes/eco-hoover-smith.md >}}
+
+{{< include Notes/eco-losch-theory.md >}}
+
+## Geography of Transport and Trade
+
+{{< include Notes/eco-spatial-interaction.md >}}
+
+{{< include Notes/eco-gravity-model.md >}}
+
+## Regional Development
+
+{{< include Notes/reg-growth-pole.md >}}
+
+{{< include Notes/reg-myrdal.md >}}
+
+{{< include Notes/reg-hirschman.md >}}
+
+{{< include Notes/reg-friedmann.md >}}
+
+{{< include Notes/reg-export-base.md >}}
+
+{{< include Notes/reg-dependency-theory.md >}}
+
+## Political Geography
+
+{{< include Notes/csp-heartland.md >}}
+
+{{< include Notes/csp-rimland.md >}}
+
+## Geographical Techniques / Cartography and Geo-Spatial Techniques
+
+{{< include Notes/tech-hypothesis-testing.md >}}
+
+## Remote Sensing and GIS _(Advanced)_
+
+{{< include Notes/rs-gis-data-models.md >}}
+
+{{< include Notes/rs-vector-model.md >}}
+
+## Geospatial Modelling, AI and Machine Learning
+
+{{< include Notes/ml-spatial-regression.md >}}
+
+{{< include Notes/ml-model-evaluation.md >}}
+
+## Research Methodology
+
+{{< include Notes/rm-hypothesis.md >}}
+
+## Natural Hazards and Disaster Management
+
+{{< include Notes/ndm-dm-cycle.md >}}
+
+{{< include Notes/ndm-odisha-model.md >}}
+
+## Human Development and Sustainable Development
+
+{{< include Notes/hsd-epidemiological-transition.md >}}
+

@@ -1,0 +1,92 @@
+# Physical Geography / Geomorphology
+
+{{< include Notes/pg-meaning-scope.md >}}
+
+{{< include Notes/pg-earth-interior.md >}}
+
+{{< include Notes/pg-origin-continents-oceans.md >}}
+
+{{< include Notes/pg-isostasy.md >}}
+
+{{< include Notes/pg-continental-drift.md >}}
+
+{{< include Notes/pg-plate-tectonics.md >}}
+
+{{< include Notes/pg-seafloor-spreading.md >}}
+
+{{< include Notes/pg-endo-exo-forces.md >}}
+
+{{< include Notes/pg-earth-movements.md >}}
+
+{{< include Notes/pg-seismicity.md >}}
+
+{{< include Notes/pg-folding.md >}}
+
+{{< include Notes/pg-faulting.md >}}
+
+{{< include Notes/pg-vulcanicity.md >}}
+
+{{< include Notes/pg-earthquakes.md >}}
+
+{{< include Notes/pg-davis-cycle.md >}}
+
+{{< include Notes/pg-penck-cycle.md >}}
+
+{{< include Notes/pg-slope-theories.md >}}
+
+{{< include Notes/pg-slope-processes.md >}}
+
+{{< include Notes/pg-denudation.md >}}
+
+{{< include Notes/pg-chemical-weathering.md >}}
+
+{{< include Notes/pg-mechanical-weathering.md >}}
+
+{{< include Notes/pg-bio-weathering-mass-wasting.md >}}
+
+{{< include Notes/pg-applied-geomorphology.md >}}
+
+{{< include Notes/pg-modern-techniques.md >}}
+
+{{< include Notes/pg-drainage-basin.md >}}
+
+{{< include Notes/pg-morphometry.md >}}
+
+{{< include Notes/pg-drainage-patterns.md >}}
+
+{{< include Notes/pg-fluvial-landforms.md >}}
+
+{{< include Notes/pg-aeolian-landforms.md >}}
+
+{{< include Notes/pg-glacial-landforms.md >}}
+
+{{< include Notes/pg-karst-landforms.md >}}
+
+{{< include Notes/pg-coastal-landforms.md >}}
+
+{{< include Notes/pg-hazard-earthquakes.md >}}
+
+{{< include Notes/pg-hazard-volcanoes.md >}}
+
+{{< include Notes/pg-hazard-landslides.md >}}
+
+{{< include Notes/pg-hazard-avalanches.md >}}
+
+{{< include Notes/pg-anthropogenic-erosion.md >}}
+
+{{< include Notes/pg-urban-geomorphology.md >}}
+
+{{< include Notes/pg-coastal-management.md >}}
+
+{{< include Notes/pg-land-degradation.md >}}
+
+{{< include Notes/pg-land-restoration.md >}}
+
+{{< include Notes/pg-engineering-geomorphology.md >}}
+
+{{< include Notes/pg-sustainable-geomorphology.md >}}
+
+{{< include Notes/pg-practical.md >}}
+
+{{< include Notes/pg-supplementary.md >}}
+
