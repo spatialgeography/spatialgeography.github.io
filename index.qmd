@@ -51,7 +51,7 @@ Welcome to **Geography OpenCourseWare** — a curated, open-access platform desi
 
 * [Remote Sensing and GIS _(Advanced)_](Remote-Sensing-and-GIS-Advanced.qmd)
 
-* [Geospatial Modelling, AI and Machine Learning](Geospatial-Modelling,-AI-and-Machine-Learning.qmd)
+* [Geospatial Modelling, AI and Machine Learning](Geospatial-Modelling-AI-ML.qmd)
 
 * [Research Methodology](Research-Methodology.qmd)
 
