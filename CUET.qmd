@@ -1,3 +1,0 @@
-# CUET Previous Year Questions
-
-- [CUET PG 2024](PYQs/cuet-pg-2024.md)

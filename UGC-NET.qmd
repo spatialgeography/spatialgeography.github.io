@@ -1,3 +1,0 @@
-# UGC NET Previous Year Questions
-
-- [UGC NET 2024 June](PYQs/ugc-net-2024-june.md)

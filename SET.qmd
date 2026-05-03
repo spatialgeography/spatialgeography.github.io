@@ -1,8 +1,0 @@
-# SET Previous Year Questions
-
-- [WB SET 2025](PYQs/wbset-2025.md)
-- [WB SET 2024](PYQs/wbset-2024.md)
-- [WB SET 2023](PYQs/wbset-2023.md)
-- [WB SET 2022](PYQs/wbset-2022.md)
-- [WB SET 2021](PYQs/wbset-2021.md)
-- [WB SET 2020](PYQs/wbset-2020.md)
