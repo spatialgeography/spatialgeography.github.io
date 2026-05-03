@@ -8,7 +8,6 @@ Welcome to **Geography OpenCourseWare** — a curated, open-access platform desi
 
 * [Geography in News](Geography-in-News.qmd)
 * [Theories, Models, Books & Concepts](Theories-and-Models.qmd) <sup>**<span style="color:red">Updated</span>**</sup>
-* [Interactive Knowledge Graph](Knowledge-Graph.qmd) <span style="font-size: 0.7em; vertical-align: super; color: #888;">graph</span>
 
 ---
 
