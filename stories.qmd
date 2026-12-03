@@ -1,0 +1,29 @@
+---
+title: ""
+pagetitle: "Stories · Spatial Geography Lab"
+description-meta: "First-person stories from members and alumni of the Spatial Geography Lab, Ravenshaw University."
+page-layout: custom
+listing:
+  - id: story-list
+    contents: stories
+    template: _templates/stories.ejs
+    sort: "date desc"
+---
+
+::: {.frame .page-main}
+
+```{=html}
+<section>
+  <h1 class="page">In their words</h1>
+  <p class="lede" style="margin-top:12px">Members and alumni write about their time in the lab: how they started, what they learned in the field and at the screen, and where they went next.</p>
+  <p class="small muted">Leaving the lab? Add your story as <code>stories/&lt;firstname&gt;.qmd</code> (copy an existing one).</p>
+```
+
+::: {#story-list}
+:::
+
+```{=html}
+</section>
+```
+
+:::

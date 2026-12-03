@@ -1,0 +1,33 @@
+/*-- scss:defaults --*/
+// Dark theme. Colours follow pulakeshpradhan.github.io (body.quarto-dark tokens).
+$font-family-sans-serif: "Inter", Arial, sans-serif;
+$headings-font-family: "Outfit", "Inter", Arial, sans-serif;
+$font-size-root: 16px;
+$body-bg: #0f172a;
+$body-color: #e2e8f0;
+$link-color: #7cc4e0;
+$primary: #2b7a99;
+$success: #2fa865;
+$secondary: #94a3b8;
+$border-color: #334155;
+$navbar-bg: #0b1222;
+$navbar-fg: #e2e8f0;
+$navbar-hl: #6fd39b;
+$footer-bg: #0b1222;
+$footer-fg: #94a3b8;
+$code-color: #e2e8f0;
+$code-bg: #1e293b;
+
+/*-- scss:rules --*/
+:root {
+  --paper: #0f172a; --surface: #1e293b; --ink: #f8fafc; --text: #e2e8f0; --muted: #94a3b8;
+  --accent: #2b7a99; --accent-hover: #3790b3; --accent-text: #7cc4e0;
+  --green: #2fa865; --green-text: #6fd39b; --ok: #6fd39b;
+  --rule: #334155; --soft: #172033; --ill: #172033; --tint: rgba(56, 189, 248, .08); --tint-green: rgba(74, 222, 128, .07);
+  --nav-bg: #0b1222; --nav-fg: #e2e8f0; --nav-hl: #6fd39b;
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, .3); --shadow-md: 0 12px 24px rgba(0, 0, 0, .35);
+  --radius: 12px; --radius-sm: 8px;
+  --transition-fast: .15s ease;
+  --body: "Inter", Arial, sans-serif; --heading: "Outfit", "Inter", Arial, sans-serif;
+  color-scheme: dark;
+}

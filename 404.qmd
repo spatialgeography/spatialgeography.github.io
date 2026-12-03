@@ -1,0 +1,17 @@
+---
+title: ""
+pagetitle: "Page not found · Spatial Geography Lab"
+page-layout: custom
+---
+
+::: {.frame .page-main}
+
+```{=html}
+<section>
+  <h1 class="page">Off the map</h1>
+  <p class="lede" style="margin-top:12px">We couldn't find that page. It may have moved when the site was redesigned.</p>
+  <div class="btns"><a class="btn btn-primary" href="/">Home</a><a class="btn btn-outline-primary" href="/research.html">Research</a><a class="btn btn-outline-primary" href="/people.html">People</a></div>
+</section>
+```
+
+:::

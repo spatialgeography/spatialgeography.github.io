@@ -1,0 +1,47 @@
+# Lab news, newest first. Entries in [square brackets] are PLACEHOLDERS — replace or delete them.
+#   when: YYYY-MM (or YYYY)   type: paper | award | grant | people | talk | event | media | field | other
+#   text: one sentence (HTML allowed)        note: optional extra line
+#   photos: optional list of {src, alt}      press: optional list of {label, url}
+#   links: optional list of {label, url}
+- when: 2026-12
+  type: other
+  text: The <b>Spatial Geography Lab</b> website is live — research, people, teaching resources and openings in one place.
+- when: 2026-11
+  type: paper
+  text: '[Paper title] accepted in <b>[Journal name]</b>.'
+  links:
+  - label: Publications
+    url: /papers/index.html
+- when: 2026-10
+  type: event
+  text: '[Hands-on workshop on Google Earth Engine for M.A./M.Sc. students].'
+  photos:
+  - src: /images/memories/workshop-1.svg
+    alt: Workshop photo placeholder
+- when: 2026-09
+  type: field
+  text: '[Field survey in the Mahanadi delta / Chilika region with the M.A. batch].'
+  photos:
+  - src: /images/memories/field-1.svg
+    alt: Field visit photo placeholder
+- when: 2026-08
+  type: people
+  text: '[Research Scholar 5] joins the lab as a PhD scholar.'
+- when: 2026-07
+  type: talk
+  text: '[Invited talk on GeoAI for disaster risk at an event / institution].'
+- when: 2026-05
+  type: grant
+  text: '[Research project sanctioned by funding agency].'
+- when: 2026-03
+  type: award
+  text: '[Award or fellowship received by a lab member].'
+- when: 2025-12
+  type: event
+  text: '[Lab presents at a national / international geography conference].'
+  photos:
+  - src: /images/memories/event-1.svg
+    alt: Conference photo placeholder
+- when: 2025-08
+  type: other
+  text: '[The Spatial Geography Lab is set up in the Department of Geography, Ravenshaw University].'

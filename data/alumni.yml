@@ -1,0 +1,29 @@
+# Lab alumni. ALL ENTRIES BELOW ARE PLACEHOLDERS.
+#   group: PhD | M.A./M.Sc. | Project staff & interns    year: year left    now: current position
+#   optional: role, url, note, story (link to /stories/<name>.html)
+- name: Alumnus 1
+  group: PhD
+  year: 2025
+  now: '[Current position, Institution]'
+  story: /stories/alumnus-1.html
+- name: Alumnus 2
+  group: M.A./M.Sc.
+  year: 2025
+  now: '[PhD programme, University]'
+  story: /stories/alumnus-2.html
+- name: Alumnus 3
+  group: M.A./M.Sc.
+  year: 2024
+  now: '[GIS Analyst, Organisation]'
+- name: Alumnus 4
+  group: M.A./M.Sc.
+  year: 2024
+  now: '[Assistant Professor, College]'
+- name: Alumnus 5
+  group: Project staff & interns
+  year: 2024
+  now: '[Remote Sensing Scientist, Agency]'
+- name: Alumnus 6
+  group: Project staff & interns
+  year: 2023
+  now: '[Urban Planner, Authority]'

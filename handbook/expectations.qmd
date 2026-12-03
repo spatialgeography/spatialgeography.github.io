@@ -1,0 +1,33 @@
+---
+title: "Expectations"
+subtitle: "What members can expect from the lab, and what the lab expects from members"
+---
+
+::: {.callout-note}
+Draft — to be reviewed and updated by the lab lead.
+:::
+
+## From the lab
+
+- Regular one-to-one meetings with your supervisor — [frequency].
+- Feedback on drafts within [time period].
+- Access to lab computers, software, data and field equipment.
+- Help finding conferences, workshops, fellowships and next steps.
+
+## From members
+
+- Attend the weekly lab meeting and present your progress in turn.
+- Keep your data, code and notes organised and backed up (see [Software & data](software-data.qmd)).
+- Follow the [fieldwork safety rules](fieldwork.qmd) and university regulations.
+- Cite properly and never plagiarise — the university checks every thesis (see [Writing & citation](writing.qmd)).
+- Be kind and generous: help newer members with GIS, coding and field methods.
+
+## PhD milestones
+
+| Stage | Typical timing | What it involves |
+|---|---|---|
+| Coursework | [Semester 1–2] | [Research methodology and related courses] |
+| Synopsis | [Year 1] | [Research gap, objectives, study area, methods] |
+| Progress reviews | [Every 6 months] | [Report and presentation to the committee] |
+| Pre-submission | [Year 3–4] | [Seminar and draft thesis] |
+| Thesis & viva | [Year 3–5] | [Submission, evaluation and open defence] |

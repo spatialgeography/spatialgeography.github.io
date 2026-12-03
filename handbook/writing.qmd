@@ -1,0 +1,29 @@
+---
+title: "Writing & citation"
+subtitle: "Papers, dissertations and theses"
+---
+
+::: {.callout-note}
+Draft — to be reviewed and updated by the lab lead.
+:::
+
+## Maps that pass review
+
+Every map should have a title (or caption), legend, scale bar, north arrow, coordinate grid or graticule, data source and the coordinate reference system. Export at 300 dpi or more.
+
+## Writing a paper
+
+1. Start with the figures — they are the argument.
+2. Write the methods while you do the work.
+3. Introduction last: the gap, why it matters, what you did, what you found.
+4. Share a full draft with your supervisor at least [time period] before a deadline.
+
+## Citation and plagiarism
+
+- Manage references in Zotero; use the style the journal or university asks for.
+- Paraphrase and cite. Quote only with quotation marks and a citation.
+- Theses are checked with the plagiarism software the university uses — follow the UGC regulations on academic integrity.
+
+## Where to publish
+
+[List of journals and conferences the lab commonly targets.]

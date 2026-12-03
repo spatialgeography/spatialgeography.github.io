@@ -1,0 +1,75 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - images/**
+    - theme/vendor/**
+
+website:
+  title: "Spatial Geography Lab"
+  site-url: https://spatialgeography.github.io
+  description: "Spatial Intelligence with Social Inference. Spatial Geography Lab, Department of Geography, Ravenshaw University, Cuttack — remote sensing, GIS, GeoAI, climate hazards and regional studies for Odisha and beyond."
+  favicon: /images/brand/favicon.svg
+  image: /images/illustrations/hero-map.svg
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
+  navbar:
+    title: false
+    logo: /images/brand/logo.svg
+    logo-alt: "Spatial Geography Lab"
+    search: true
+    collapse-below: lg
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: papers/index.qmd
+      - text: People
+        href: people.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Join
+        href: join.qmd
+      - text: Handbook
+        href: handbook/index.qmd
+      - text: News
+        href: news.qmd
+  page-footer:
+    left: |
+      © 2026 Spatial Geography Lab · <i>Spatial Intelligence with Social Inference</i><br>
+      Department of Geography, Ravenshaw University, Cuttack, Odisha<br>
+      [Email: lab email address]
+    center: |
+      [YouTube](https://www.youtube.com/@SpatialGeography) ·
+      [GitHub](https://github.com/spatialgeography) ·
+      [Ravenshaw University](https://ravenshawuniversity.ac.in/)
+    right: |
+      <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a><br>
+      Supported by [funding agencies]
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme/light.scss, theme/site.scss]
+      dark: [darkly, theme/dark.scss, theme/site.scss]
+    toc: false
+    page-layout: full
+    highlight-style: a11y
+    code-copy: true
+    code-overflow: wrap
+    date-format: "MMMM D, YYYY"
+    include-after-body: [theme/toggle.html, theme/lightbox.html]
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+        <meta name="theme-color" content="#1a5f7a">
+        <script>
+        // Follow the OS light/dark setting until someone uses the switch (see theme/toggle.html).
+        try { if (!localStorage.getItem("lab-theme-chosen")) localStorage.setItem("quarto-color-scheme", window.matchMedia("(prefers-color-scheme: dark)").matches ? "alternate" : "default"); } catch (e) {}
+        </script>
+
+execute:
+  freeze: auto

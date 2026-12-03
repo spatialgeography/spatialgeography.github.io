@@ -1,0 +1,87 @@
+---
+title: ""
+pagetitle: "Join · Spatial Geography Lab"
+description-meta: "Openings at the Spatial Geography Lab, Ravenshaw University: PhD, M.A./M.Sc. dissertations, project positions and research internships in GIS, remote sensing and geography."
+page-layout: custom
+listing:
+  - id: join-quotes
+    contents: data/quotes.yml
+    template: _templates/quotes.ejs
+    sort: false
+    max-items: 3
+---
+
+::: {.frame .page-main}
+
+```{=html}
+<section>
+  <div class="grid g2" style="align-items:center;gap:44px">
+    <div>
+      <h1 class="page">Join the lab</h1>
+      <p class="lede" style="margin-top:12px">We welcome PhD scholars, dissertation students, project staff and interns who want to study places through maps, satellites and fieldwork. Find the row that fits you.</p>
+      <p class="muted small">Listings may not reflect every opportunity — you are welcome to write to us at any time.</p>
+    </div>
+    <img class="ill" src="images/illustrations/students.svg" alt="">
+  </div>
+  <div class="table-wrap" style="margin-top:26px"><table>
+    <thead><tr><th>Role</th><th>For</th><th>When</th><th>How to apply</th></tr></thead>
+    <tbody>
+    <tr id="phd"><td><b>PhD</b></td><td>Postgraduates in Geography or allied subjects interested in GIS, remote sensing, hazards, urban or environmental geography</td><td><span class="status open">● Open</span> each admission cycle</td><td>Apply through the <a href="https://ravenshawuniversity.ac.in/">Ravenshaw University</a> PhD admission notification; you can also write to <a href="#">[PI Name / email]</a></td></tr>
+    <tr id="dissertation"><td><b>M.A./M.Sc. dissertation</b></td><td>Students of the Department of Geography, Ravenshaw University</td><td><span class="status open">● Open</span> each semester</td><td>[How students choose a supervisor and topic]</td></tr>
+    <tr id="project"><td><b>Project positions</b></td><td>JRF / SRF / Project Assistant on funded projects</td><td><span class="status soon">○ As advertised</span></td><td>[Link to advertisement when available]</td></tr>
+    <tr id="internships"><td><b>Research internship</b></td><td>UG/PG students from any institution wanting hands-on GIS and remote sensing experience</td><td><span class="status open">● Open</span> rolling</td><td>[Application form or email]</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="grid g3">
+  <div><h2>What you'll work on</h2><p class="muted">Satellite image analysis in Google Earth Engine, GIS and spatial statistics, field surveys and questionnaires, and maps that answer real questions about Odisha and India.</p><a class="arrow" href="research.html">Current research</a></div>
+  <div><h2>How you'll learn</h2><p class="muted">New to research? That's fine. New members start with the lab handbook, practical sessions in QGIS, R and Python, a weekly lab meeting and a reading group.</p><a class="arrow" href="handbook/index.html">Lab handbook</a></div>
+  <div><h2>Where you'll go</h2><p class="muted">[Where alumni have gone: PhD programmes, universities, ISRO/NRSC and state remote sensing centres, planning bodies, GIS industry.]</p><a class="arrow" href="people.html#alumni-list">Alumni</a></div>
+</section>
+
+<section>
+  <h2>When writing to us, please include</h2>
+  <div class="grid g2" style="gap:0 40px">
+    <div class="list-row"><span class="d">Dates</span><span>How long you can commit, and when you can start</span></div>
+    <div class="list-row"><span class="d">CV</span><span>Your most recent version, with marks and any NET/JRF/GATE result</span></div>
+    <div class="list-row"><span class="d">Interests</span><span>Which of our research themes interests you most</span></div>
+    <div class="list-row"><span class="d">Reading</span><span>One or two papers from the lab you have read, and what you took from them</span></div>
+    <div class="list-row"><span class="d">Skills</span><span>GIS, remote sensing, statistics, programming or fieldwork you have done</span></div>
+    <div class="list-row"><span class="d">Idea</span><span>A short research idea or study area you would like to work on</span></div>
+  </div>
+  <p class="muted small" style="margin-top:14px">Browse our <a href="papers/index.html">publications</a> first. A thoughtful short email matters more than a long one.</p>
+</section>
+
+<section>
+  <h2>In their words</h2>
+```
+
+::: {#join-quotes}
+:::
+
+```{=html}
+  <p style="margin-top:14px"><a class="arrow" href="stories.html">More stories</a></p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="grid g2" style="gap:0 40px">
+    <div class="list-row"><span class="d">Address</span><span>Spatial Geography Lab, Department of Geography, Ravenshaw University, Cuttack, Odisha [PIN]</span></div>
+    <div class="list-row"><span class="d">Email</span><span>[lab email address]</span></div>
+    <div class="list-row"><span class="d">Room</span><span>[Building / room number]</span></div>
+    <div class="list-row"><span class="d">Hours</span><span>[Visiting hours]</span></div>
+  </div>
+</section>
+
+<section>
+  <details>
+    <summary>Past openings</summary>
+    <div style="margin-top:10px">
+      <div class="list-row"><span class="d">—</span><span>[No past openings listed yet]</span></div>
+    </div>
+  </details>
+</section>
+```
+
+:::

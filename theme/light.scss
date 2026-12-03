@@ -1,0 +1,33 @@
+/*-- scss:defaults --*/
+// Light theme. Colours follow pulakeshpradhan.github.io (styles.css tokens).
+$font-family-sans-serif: "Inter", Arial, sans-serif;
+$headings-font-family: "Outfit", "Inter", Arial, sans-serif;
+$font-size-root: 16px;
+$body-bg: #fbfcfd;
+$body-color: #1e293b;
+$link-color: #1a5f7a;
+$primary: #1a5f7a;
+$success: #219150;
+$secondary: #64748b;
+$border-color: #e2e8f0;
+$navbar-bg: #1a5f7a;
+$navbar-fg: #ffffff;
+$navbar-hl: #6fd39b;
+$footer-bg: #f8fafc;
+$footer-fg: #64748b;
+$code-color: #1e293b;
+$code-bg: #f1f5f9;
+
+/*-- scss:rules --*/
+:root {
+  --paper: #fbfcfd; --surface: #ffffff; --ink: #0f172a; --text: #1e293b; --muted: #64748b;
+  --accent: #1a5f7a; --accent-hover: #144a5f; --accent-text: #1a5f7a;
+  --green: #219150; --green-text: #1d7f46; --ok: #1d7f46;
+  --rule: #e2e8f0; --soft: #f1f5f9; --ill: #e6f1f6; --tint: #f0f7ff; --tint-green: #f0fdf4;
+  --nav-bg: #1a5f7a; --nav-fg: #ffffff; --nav-hl: #6fd39b;
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, .05); --shadow-md: 0 12px 24px rgba(0, 0, 0, .08);
+  --radius: 12px; --radius-sm: 8px;
+  --transition-fast: .15s ease;
+  --body: "Inter", Arial, sans-serif; --heading: "Outfit", "Inter", Arial, sans-serif;
+  color-scheme: light;
+}

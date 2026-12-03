@@ -1,0 +1,58 @@
+---
+title: ""
+pagetitle: "Lab Handbook · Spatial Geography Lab"
+description-meta: "The Spatial Geography Lab handbook — onboarding, how we work, fieldwork safety, software and data, and writing."
+page-layout: custom
+toc: false
+---
+
+::: {.frame .page-main}
+
+```{=html}
+<section>
+  <div class="grid g2" style="align-items:center;gap:44px">
+    <div>
+      <h1 class="page">Lab handbook</h1>
+      <p class="lede" style="margin-top:12px">How we work, and what you need on day one. Written for members; useful for anyone curious about life in the lab.</p>
+      <p class="muted small">[Draft — to be reviewed and updated by the lab lead.]</p>
+    </div>
+    <img class="ill" src="../images/illustrations/handbook.svg" alt="">
+  </div>
+</section>
+
+<section class="grid g2" style="gap:48px">
+  <div>
+    <div class="kicker">New here? Week one</div>
+    <ol class="checklist">
+      <li><span>Read <a href="expectations.html">Expectations</a> and <a href="meetings.html">Meetings</a></span></li>
+      <li><span>Install the software in <a href="software-data.html">Software &amp; data</a> and sign up for Google Earth Engine</span></li>
+      <li><span>Add yourself to <code>data/members.yml</code> (photo optional)</span></li>
+      <li><span>Read <a href="fieldwork.html">Fieldwork &amp; safety</a> before any field visit</span></li>
+      <li><span>Join the weekly lab meeting and the reading group</span></li>
+    </ol>
+  </div>
+  <div>
+    <div class="kicker">Lab resources</div>
+    <img class="ill" src="../images/illustrations/datasets-tools.svg" alt="" style="margin-bottom:10px;aspect-ratio:2/1">
+    <div class="list-row"><span class="d">Computers</span><span>[Lab workstations, specifications and booking]</span></div>
+    <div class="list-row"><span class="d">Equipment</span><span>[GPS units, survey instruments, drone — how to borrow]</span></div>
+    <div class="list-row"><span class="d">Data</span><span>[Shared drive / lab data archive location]</span></div>
+  </div>
+</section>
+
+<section class="grid g3">
+  <div class="col"><h3>Joining</h3><ul>
+    <li><a href="expectations.html">Expectations</a></li>
+    <li><a href="meetings.html">Meetings &amp; reading group</a></li></ul></div>
+  <div class="col"><h3>Research</h3><ul>
+    <li><a href="fieldwork.html">Fieldwork &amp; safety</a></li>
+    <li><a href="software-data.html">Software &amp; data</a></li>
+    <li><a href="writing.html">Writing &amp; citation</a></li></ul></div>
+  <div class="col"><h3>Elsewhere</h3><ul>
+    <li><a href="../teaching.html">Teaching &amp; resources</a></li>
+    <li><a href="https://www.youtube.com/@SpatialGeography">YouTube tutorials</a></li>
+    <li><a href="https://github.com/spatialgeography">GitHub</a></li></ul></div>
+</section>
+```
+
+:::

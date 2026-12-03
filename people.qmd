@@ -1,0 +1,121 @@
+---
+title: ""
+pagetitle: "People · Spatial Geography Lab"
+description-meta: "Members and alumni of the Spatial Geography Lab, Department of Geography, Ravenshaw University."
+page-layout: custom
+lightbox: true
+listing:
+  - id: phd
+    contents: data/members.yml
+    template: _templates/people.ejs
+    include: {role: PhD}
+    sort: false
+  - id: masters
+    contents: data/members.yml
+    template: _templates/people.ejs
+    include: {role: Masters}
+    sort: false
+  - id: staff
+    contents: data/members.yml
+    template: _templates/people.ejs
+    include: {role: Project staff}
+    sort: false
+  - id: interns
+    contents: data/members.yml
+    template: _templates/people.ejs
+    include: {role: Intern}
+    sort: false
+  - id: alumni
+    contents: data/alumni.yml
+    template: _templates/alumni.ejs
+    sort: false
+  - id: people-photos
+    contents: data/photos.yml
+    template: _templates/life-photos.ejs
+    include: {home: true}
+    sort: false
+---
+
+::: {.frame .page-main}
+
+```{=html}
+<section>
+  <h1 class="page">People</h1>
+  <p class="lede" style="margin-top:12px">[Number] researchers today — PhD scholars, dissertation students, project staff and interns — and [number] alumni in academia, government and industry.</p>
+  <div class="ptiles">
+    <a href="#phd"><img src="images/memories/lab-1.svg" alt="" loading="lazy"><b>The team</b><span>PhD, Masters and project staff</span></a>
+    <a href="#alumni-list"><img src="images/memories/event-2.svg" alt="" loading="lazy"><b>Alumni</b><span>Where they are now</span></a>
+    <a href="stories.html"><img src="images/illustrations/talk.svg" alt="" loading="lazy"><b>Stories</b><span>In their own words</span></a>
+    <a href="photos.html"><img src="images/memories/field-1.svg" alt="" loading="lazy"><b>Photos</b><span>Fieldwork, workshops, events</span></a>
+  </div>
+  <div class="jump"><a href="#pi">Lab lead</a><a href="#phd">PhD</a><a href="#masters">Masters</a><a href="#staff">Project staff</a><a href="#interns">Interns</a><a href="#alumni-list">Alumni</a><a href="#photos">Photos</a></div>
+  <div class="pi-row" id="pi">
+    <img class="photo" style="aspect-ratio:1" src="images/avatars/avatar-1.svg" alt="[PI Name]">
+    <div><div class="kicker" style="margin-bottom:4px">Lab lead</div>
+      <h2 style="margin:0 0 4px">[PI Name]</h2>
+      <p class="muted" style="margin:0 0 6px">[Designation], Department of Geography, Ravenshaw University, Cuttack · [Education / previous positions]</p>
+      <p class="small" style="margin:0 0 6px">[Two or three lines on research interests and expertise.]</p>
+      <p class="small" style="margin:0"><a href="#">[Personal website]</a> · <a href="#">[Google Scholar]</a> · <a href="#">[ORCID]</a> · <a href="#">[Email]</a></p></div>
+  </div>
+  <h2 id="phd" style="margin-top:36px">PhD scholars</h2>
+```
+
+::: {#phd}
+:::
+
+```{=html}
+  <h2 id="masters" style="margin-top:36px">Masters dissertation students</h2>
+```
+
+::: {#masters}
+:::
+
+```{=html}
+  <h2 id="staff" style="margin-top:36px">Project staff</h2>
+```
+
+::: {#staff}
+:::
+
+```{=html}
+  <h2 id="interns" style="margin-top:36px">Interns</h2>
+```
+
+::: {#interns}
+:::
+
+```{=html}
+  <p class="small muted" style="margin-top:18px">New member? Add yourself to <code>data/members.yml</code>; add a photo in <code>images/members/</code>, or leave it out to show an avatar.</p>
+</section>
+
+<section>
+  <h2 id="alumni-list">Alumni</h2>
+  <p class="muted" style="max-width:64ch">[Where alumni are now: universities, research institutes, government departments and companies.]</p>
+```
+
+::: {#alumni}
+:::
+
+```{=html}
+</section>
+
+<section>
+  <h2 id="photos">Photos</h2>
+```
+
+::: {#people-photos}
+:::
+
+```{=html}
+  <p style="margin-top:12px"><a class="arrow" href="photos.html">All photos by year</a></p>
+</section>
+
+<script>
+document.querySelectorAll('#alumchips .chip').forEach(c => c.onclick = () => {
+  document.querySelectorAll('#alumchips .chip').forEach(x => x.classList.toggle('on', x === c));
+  document.querySelectorAll('#alumtable tbody tr').forEach(r => r.style.display = (c.dataset.g === 'all' || r.dataset.g === c.dataset.g) ? '' : 'none');
+});
+</script>
+```
+
+:::

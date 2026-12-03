@@ -1,0 +1,23 @@
+---
+title: "Meetings & reading group"
+---
+
+::: {.callout-note}
+Draft — to be reviewed and updated by the lab lead.
+:::
+
+## Weekly lab meeting
+
+- **When:** [Day, time] · **Where:** [Room]
+- Each week one or two members present: progress, a problem they are stuck on, or a map they are proud of.
+- Keep it short — 10 slides or fewer. Bring questions, not just results.
+
+## Reading group
+
+- **When:** [Day, time, frequency]
+- One person picks a paper and leads the discussion. Everyone reads it beforehand.
+- Mix classics of geographic thought with recent remote sensing and GeoAI papers.
+
+## One-to-one meetings
+
+- [Frequency] with your supervisor. Send a short note of what you did, what's next and where you need help, a day before.

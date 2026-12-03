@@ -1,0 +1,77 @@
+---
+title: ""
+pagetitle: "Research · Spatial Geography Lab"
+description-meta: "Research at the Spatial Geography Lab, Ravenshaw University: Earth observation, GeoAI, climate hazards, urban and regional studies, environment and natural resources."
+page-layout: custom
+---
+
+::: {.frame .page-main}
+
+```{=html}
+<section>
+  <h1 class="page">Research</h1>
+  <p class="lede" style="margin-top:12px">Five themes, one approach: start from a geographical question, gather the evidence — satellites, surveys, census and field data — model it spatially, and share maps and findings with the people who can use them. <a href="papers/index.html">All publications</a>.</p>
+  <div class="jump"><a href="#eo">Earth Observation</a><a href="#geoai">GeoAI</a><a href="#hazards">Climate &amp; Hazards</a><a href="#urban">Urban &amp; Regional</a><a href="#environment">Environment &amp; Resources</a><a href="#tools">Datasets &amp; tools</a></div>
+
+  <div class="area" id="eo"><img class="ill" src="images/illustrations/earth-observation.svg" alt=""><div>
+    <h2 style="margin-bottom:6px">Earth Observation</h2>
+    <p class="muted">Long satellite records from Landsat, Sentinel and MODIS, processed in Google Earth Engine, let us measure change in land cover, water bodies, vegetation and coastlines over decades.</p>
+    <div class="projects">
+      <span>[Project title] <span>Landsat · 1990–2025</span></span>
+      <span>[Project title] <span>Sentinel-2 · LULC</span></span>
+      <span>[Project title] <span>Shoreline change</span></span>
+    </div></div></div>
+
+  <div class="area" id="geoai"><img class="ill" src="images/illustrations/geoai.svg" alt=""><div>
+    <h2 style="margin-bottom:6px">GeoAI &amp; Spatial Data Science</h2>
+    <p class="muted">Machine learning, deep learning and spatial statistics — random forests, CNNs, geographically weighted regression, kriging — for classification, susceptibility mapping and prediction.</p>
+    <div class="projects">
+      <span>[Project title] <span>Deep learning</span></span>
+      <span>[Project title] <span>Spatial regression</span></span>
+      <span>[Project title] <span>Open-source tools</span></span>
+    </div></div></div>
+
+  <div class="area" id="hazards"><img class="ill" src="images/illustrations/hazards.svg" alt=""><div>
+    <h2 style="margin-bottom:6px">Climate &amp; Hazards</h2>
+    <p class="muted">Odisha faces cyclones, floods, droughts and heatwaves. We map exposure and vulnerability, study rainfall and temperature trends, and support community-based disaster risk reduction.</p>
+    <div class="projects">
+      <span>[Project title] <span>Cyclone risk</span></span>
+      <span>[Project title] <span>Flood mapping</span></span>
+      <span>[Project title] <span>Heat stress</span></span>
+    </div></div></div>
+
+  <div class="area" id="urban"><img class="ill" src="images/illustrations/urban.svg" alt=""><div>
+    <h2 style="margin-bottom:6px">Urban &amp; Regional Studies</h2>
+    <p class="muted">How cities like Cuttack and Bhubaneswar grow, how settlements and populations change, and what that means for services, planning and regional inequality.</p>
+    <div class="projects">
+      <span>[Project title] <span>Urban expansion</span></span>
+      <span>[Project title] <span>Population &amp; census</span></span>
+      <span>[Project title] <span>Regional development</span></span>
+    </div></div></div>
+
+  <div class="area" id="environment" style="border-bottom:0"><img class="ill" src="images/illustrations/environment.svg" alt=""><div>
+    <h2 style="margin-bottom:6px">Environment &amp; Resources</h2>
+    <p class="muted">Wetlands and lagoons, mangroves, forests, watersheds and agriculture — monitoring natural resources and the livelihoods that depend on them.</p>
+    <div class="projects">
+      <span>[Project title] <span>Wetlands</span></span>
+      <span>[Project title] <span>Mangroves</span></span>
+      <span>[Project title] <span>Watershed &amp; soil erosion</span></span>
+    </div></div></div>
+</section>
+
+<section id="tools">
+  <div class="area" style="border-bottom:0;padding-top:0"><img class="ill" src="images/illustrations/datasets-tools.svg" alt=""><div>
+  <h2 style="margin-bottom:6px">Datasets &amp; tools</h2>
+  <p class="muted">Code, datasets and teaching material released with our work, for others to use and build on.</p></div></div>
+  <div class="grid g3" style="gap:0 28px">
+    <div class="list-row"><span class="d">Code</span><span><a href="https://github.com/spatialgeography">GitHub</a> — scripts and notebooks</span></div>
+    <div class="list-row"><span class="d">Tutorials</span><span><a href="https://www.youtube.com/@SpatialGeography">YouTube</a> — GIS &amp; GEE lessons</span></div>
+    <div class="list-row"><span class="d">Dataset</span><span>[Dataset name] — [short description]</span></div>
+    <div class="list-row"><span class="d">Dataset</span><span>[Dataset name] — [short description]</span></div>
+    <div class="list-row"><span class="d">Web map</span><span>[Web map / app name] — [short description]</span></div>
+    <div class="list-row"><span class="d">Toolkit</span><span>[Tool name] — [short description]</span></div>
+  </div>
+</section>
+```
+
+:::

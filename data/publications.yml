@@ -1,0 +1,77 @@
+# Publications, newest first. ALL ENTRIES ARE PLACEHOLDERS — copy an entry and edit it.
+#   type: article | chapter | book | conference | thesis | dataset
+#   themes: any of eo | geoai | hazards | urban | environment
+#   figure: a figure from the paper (put files in images/papers/)
+#   award: optional short label    selected: true to show it in the "Selected" strip (add short + venue_short)
+- title: '[Paper title: land use and land cover change using Landsat and Sentinel-2]'
+  authors: Research Scholar 1, [PI Name]
+  venue: '[Journal name], 2026'
+  year: 2026
+  type: article
+  themes: [eo, environment]
+  figure: /images/papers/figure-lulc.svg
+  selected: true
+  short: '[Land use change study]'
+  venue_short: '[Journal] 2026'
+  links:
+  - label: DOI
+    url: '#'
+- title: '[Paper title: cyclone exposure and coastal vulnerability mapping]'
+  authors: Research Scholar 2, [Co-author], [PI Name]
+  venue: '[Journal name], 2026'
+  year: 2026
+  type: article
+  themes: [hazards]
+  figure: /images/papers/figure-map.svg
+  selected: true
+  short: '[Coastal vulnerability]'
+  venue_short: '[Journal] 2026'
+  links:
+  - label: DOI
+    url: '#'
+- title: '[Paper title: machine learning for flood susceptibility]'
+  authors: Research Scholar 5, Research Scholar 4, [PI Name]
+  venue: '[Conference name], 2026'
+  year: 2026
+  type: conference
+  themes: [geoai, hazards]
+  figure: /images/papers/figure-scatter.svg
+  selected: true
+  short: '[Flood susceptibility with ML]'
+  venue_short: '[Conference] 2026'
+  links:
+  - label: PDF
+    url: '#'
+  - label: Code
+    url: '#'
+- title: '[Paper title: urban expansion and peri-urban change]'
+  authors: Research Scholar 3, [PI Name]
+  venue: '[Journal name], 2025'
+  year: 2025
+  type: article
+  themes: [urban, eo]
+  figure: /images/papers/figure-line.svg
+  selected: true
+  short: '[Urban growth study]'
+  venue_short: '[Journal] 2025'
+  links:
+  - label: DOI
+    url: '#'
+- title: '[Book chapter title: geospatial techniques for regional planning]'
+  authors: '[PI Name], Masters Student 1'
+  venue: '[Book title], [Publisher], 2025'
+  year: 2025
+  type: chapter
+  themes: [urban]
+  figure: /images/papers/figure-flow.svg
+  links: []
+- title: '[Paper title: rainfall and temperature trends]'
+  authors: Masters Student 3, [PI Name]
+  venue: '[Journal name], 2024'
+  year: 2024
+  type: article
+  themes: [environment, hazards]
+  figure: /images/papers/figure-bars.svg
+  links:
+  - label: DOI
+    url: '#'

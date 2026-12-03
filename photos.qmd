@@ -1,0 +1,30 @@
+---
+title: ""
+pagetitle: "Photos · Spatial Geography Lab"
+description-meta: "Photos from the Spatial Geography Lab, Ravenshaw University — fieldwork, workshops, seminars and lab life."
+page-layout: custom
+lightbox: true
+listing:
+  - id: photo-list
+    contents: data/photos.yml
+    template: _templates/photos.ejs
+    sort: false
+---
+
+::: {.frame .page-main}
+
+```{=html}
+<section>
+  <h1 class="page">Photos</h1>
+  <p class="lede" style="margin-top:12px">Fieldwork, workshops, seminars and lab life. Click a photo to see it full screen.</p>
+  <p class="small muted">Adding photos? Put them in <code>images/memories/</code> and add an entry to <code>data/photos.yml</code>.</p>
+```
+
+::: {#photo-list}
+:::
+
+```{=html}
+</section>
+```
+
+:::

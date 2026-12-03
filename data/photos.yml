@@ -1,0 +1,48 @@
+# Lab photos, newest first. ALL ENTRIES ARE PLACEHOLDERS — put real photos in images/memories/ and update src/title.
+#   caption: one line; description: shown in the full-screen view
+#   home: true shows the photo in the "Life in the lab" mosaic on the homepage (keep it to five; the first is shown large)
+- year: 2026
+  src: /images/memories/lab-1.svg
+  title: '[Lab group photo]'
+  description: '[Description of the photo]'
+  when: '[Month 2026]'
+  home: true
+- year: 2026
+  src: /images/memories/field-1.svg
+  title: '[Field survey]'
+  description: '[Description of the photo]'
+  when: '[Month 2026]'
+  home: true
+- year: 2026
+  src: /images/memories/workshop-1.svg
+  title: '[GIS workshop]'
+  description: '[Description of the photo]'
+  when: '[Month 2026]'
+  home: true
+- year: 2026
+  src: /images/memories/event-2.svg
+  title: '[Seminar / guest lecture]'
+  description: '[Description of the photo]'
+  when: '[Month 2026]'
+  home: true
+- year: 2025
+  src: /images/memories/field-2.svg
+  title: '[Field trip]'
+  description: '[Description of the photo]'
+  when: '[Month 2025]'
+  home: true
+- year: 2025
+  src: /images/memories/event-1.svg
+  title: '[Conference presentation]'
+  description: '[Description of the photo]'
+  when: '[Month 2025]'
+- year: 2025
+  src: /images/memories/lab-2.svg
+  title: '[Lab meeting]'
+  description: '[Description of the photo]'
+  when: '[Month 2025]'
+- year: 2025
+  src: /images/memories/visit-1.svg
+  title: '[Institutional visit]'
+  description: '[Description of the photo]'
+  when: '[Month 2025]'

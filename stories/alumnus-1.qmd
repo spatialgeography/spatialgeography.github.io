@@ -1,0 +1,27 @@
+---
+title: "[Story title: from field surveys to a PhD]"
+author: "Alumnus 1"
+date: 2026-06-01
+image: /images/memories/field-2.svg
+description: "[One-line summary of the story]"
+---
+
+::: {.callout-note}
+This is a placeholder story. Replace the text below with a real first-person account.
+:::
+
+## How I started
+
+[How you came to the lab, what you knew before, and your first project.]
+
+## What I worked on
+
+[Your research question, study area, data and methods — satellites, surveys, GIS, statistics.]
+
+## What I learned
+
+[Skills, fieldwork experiences, mentorship, mistakes and what you would tell a new member.]
+
+## Where I am now
+
+[Your current position and how the lab helped you get there.]

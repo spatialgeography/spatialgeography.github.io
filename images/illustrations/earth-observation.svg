@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-hidden="true"><rect width="600" height="400" fill="#123f52"/>
+  <circle cx="300" cy="760" r="520" fill="#1a5f7a"/>
+  <circle cx="300" cy="760" r="520" fill="none" stroke="#7cc4e0" stroke-width="2" opacity=".5"/>
+  <path d="M-20 300 Q150 250 300 262 T620 300" fill="none" stroke="#6fd39b" stroke-width="2" opacity=".6"/>
+  <ellipse cx="300" cy="190" rx="250" ry="70" fill="none" stroke="#ffffff" stroke-dasharray="4 8" opacity=".45"/>
+  <polygon points="410,150 360,262 470,262" fill="#6fd39b" opacity=".22"/>
+  <g transform="translate(410 140) rotate(-18)">
+    <rect x="-46" y="-9" width="34" height="18" fill="#7cc4e0"/><rect x="12" y="-9" width="34" height="18" fill="#7cc4e0"/>
+    <rect x="-12" y="-14" width="24" height="28" fill="#ffffff"/><circle cx="0" cy="18" r="5" fill="#6fd39b"/>
+  </g>
+  <g fill="#ffffff" opacity=".7"><circle cx="80" cy="60" r="1.6"/><circle cx="160" cy="110" r="1.2"/><circle cx="520" cy="70" r="1.6"/><circle cx="560" cy="200" r="1.2"/><circle cx="40" cy="190" r="1.2"/></g>
+</svg>

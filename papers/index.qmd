@@ -1,0 +1,74 @@
+---
+title: ""
+pagetitle: "Publications · Spatial Geography Lab"
+description-meta: "Publications from the Spatial Geography Lab, Ravenshaw University — remote sensing, GIS, GeoAI, hazards, urban and environmental geography."
+page-layout: custom
+listing:
+  - id: selected
+    contents: ../data/publications.yml
+    template: ../_templates/pubs-selected.ejs
+    include: {selected: true}
+    sort: false
+  - id: all-pubs
+    contents: ../data/publications.yml
+    template: ../_templates/pubs.ejs
+    sort: false
+---
+
+::: {.frame .page-main}
+
+```{=html}
+<section>
+  <h1 class="page">Publications</h1>
+  <p class="muted" style="margin:10px 0 0">Journal articles, book chapters, conference papers and datasets · <a href="#">[Google Scholar]</a> · <a href="#">[ORCID]</a></p>
+  <div class="kicker" style="margin-top:30px">Selected</div>
+```
+
+::: {#selected}
+:::
+
+```{=html}
+</section>
+<section>
+  <div class="chips" id="pubchips">
+    <button class="chip on" data-t="all">All</button><button class="chip" data-t="eo">Earth Observation</button><button class="chip" data-t="geoai">GeoAI</button><button class="chip" data-t="hazards">Hazards</button><button class="chip" data-t="urban">Urban &amp; Regional</button><button class="chip" data-t="environment">Environment</button>
+    <input class="search" id="pubsearch" type="search" placeholder="Search title, author, venue" aria-label="Search publications">
+  </div>
+  <p class="small muted" id="pubcount" style="margin:6px 0 0"></p>
+```
+
+::: {#all-pubs}
+:::
+
+```{=html}
+  <p class="small muted" style="margin-top:18px">Adding a paper? One entry in <code>data/publications.yml</code>; put its figure in <code>images/papers/</code>.</p>
+</section>
+<script>
+(function () {
+  let theme = 'all';
+  const q = document.getElementById('pubsearch');
+  function apply() {
+    const term = q.value.toLowerCase().trim(); let n = 0;
+    const pubs = document.querySelectorAll('#publist .pub');
+    pubs.forEach(p => {
+      const ok = (theme === 'all' || p.dataset.t.split(' ').includes(theme)) && (!term || p.textContent.toLowerCase().includes(term));
+      p.style.display = ok ? '' : 'none'; if (ok) n++;
+    });
+    document.querySelectorAll('#publist .year').forEach(y => {
+      let el = y.nextElementSibling, any = false;
+      while (el && !el.classList.contains('year')) { if (el.style.display !== 'none') any = true; el = el.nextElementSibling; }
+      y.style.display = any ? '' : 'none';
+    });
+    document.getElementById('pubcount').textContent = n + ' of ' + pubs.length + ' publications';
+  }
+  document.querySelectorAll('#pubchips .chip').forEach(c => c.onclick = () => {
+    document.querySelectorAll('#pubchips .chip').forEach(x => x.classList.toggle('on', x === c));
+    theme = c.dataset.t; apply();
+  });
+  q.oninput = apply;
+  apply();
+})();
+</script>
+```
+
+:::

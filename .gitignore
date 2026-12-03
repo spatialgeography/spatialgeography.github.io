@@ -1,0 +1,7 @@
+/.quarto/
+/_site/
+/_freeze/
+**/*.quarto_ipynb
+.DS_Store
+desktop.ini
+new.txt

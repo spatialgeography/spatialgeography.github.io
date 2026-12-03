@@ -1,0 +1,42 @@
+---
+title: "Software & data"
+subtitle: "Tools to install and how to keep your work organised"
+---
+
+::: {.callout-note}
+Draft — to be reviewed and updated by the lab lead.
+:::
+
+## Install
+
+| Tool | Use |
+|---|---|
+| [QGIS](https://qgis.org) | Desktop GIS: mapping, digitising, spatial analysis |
+| [Google Earth Engine](https://earthengine.google.com) | Cloud processing of satellite imagery |
+| [R](https://www.r-project.org) + [RStudio](https://posit.co/download/rstudio-desktop/) | Statistics and maps (terra, sf, ggplot2, tmap) |
+| [Python](https://www.python.org) | geopandas, rasterio, earthengine-api, scikit-learn |
+| [Zotero](https://www.zotero.org) | Reference management |
+| [Quarto](https://quarto.org) | Reproducible reports, theses and this website |
+
+## Data sources
+
+- **Satellite imagery:** USGS EarthExplorer (Landsat), Copernicus (Sentinel), NASA (MODIS), ISRO Bhuvan.
+- **Elevation:** SRTM, Copernicus DEM, CartoDEM.
+- **Climate:** IMD gridded rainfall and temperature, CHIRPS, ERA5.
+- **Census & surveys:** Census of India, NFHS, NSS.
+- **Boundaries:** [Approved source for administrative boundaries].
+
+## Organise your project
+
+```
+project-name/
+├── data/raw/        # never edit — original downloads
+├── data/processed/  # outputs of your scripts
+├── scripts/         # R, Python, Earth Engine code
+├── maps/            # final figures (high-resolution)
+└── docs/            # notes, drafts, field reports
+```
+
+- Use a coordinate reference system suited to your study area and state it in every map and paper.
+- Keep code under version control on [GitHub](https://github.com/spatialgeography).
+- Back up to [lab drive / cloud] weekly.

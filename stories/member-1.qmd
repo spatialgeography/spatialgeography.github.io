@@ -1,0 +1,23 @@
+---
+title: "[Story title: my first year as a PhD scholar]"
+author: "Research Scholar 1"
+date: 2025-12-01
+image: /images/memories/lab-2.svg
+description: "[One-line summary of the story]"
+---
+
+::: {.callout-note}
+This is a placeholder story. Replace the text below with a real first-person account.
+:::
+
+## Why this lab
+
+[What drew you to spatial geography and to this lab.]
+
+## The first year
+
+[Coursework, literature review, choosing a study area, first results.]
+
+## Advice for new scholars
+
+[What you wish you had known on day one.]

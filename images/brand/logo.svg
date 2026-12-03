@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 70" role="img" aria-label="Spatial Geography Lab">
+  <circle cx="35" cy="35" r="26" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <ellipse cx="35" cy="35" rx="11" ry="26" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <line x1="9" y1="35" x2="61" y2="35" stroke="#ffffff" stroke-width="3"/>
+  <path d="M14 22 H56 M14 48 H56" stroke="#ffffff" stroke-width="2.4" opacity=".7"/>
+  <g transform="translate(52 20)"><path d="M0 16 C-9 6 -10 2 -10 -2 a10 10 0 0 1 20 0 c0 4 -1 8 -10 18z" fill="#6fd39b"/><circle cx="0" cy="-2" r="3.6" fill="#1a5f7a"/></g>
+  <text x="84" y="35" font-family="Outfit, Inter, Arial, sans-serif" font-size="25" font-weight="700" fill="#ffffff" letter-spacing=".5">SPATIAL GEOGRAPHY</text>
+  <text x="85" y="58" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#cfe7ef" letter-spacing="5">LAB · RAVENSHAW</text>
+</svg>

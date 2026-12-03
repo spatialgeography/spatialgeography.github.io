@@ -1,0 +1,53 @@
+# Current lab members. ALL ENTRIES BELOW ARE PLACEHOLDERS — replace names, areas and years.
+# New member? Add an entry. Photo is optional: without one, an avatar is shown.
+#   role: PhD | Masters | Project staff | Intern
+#   area: 2-3 short topics separated by " · "   since: year joined
+#   photo: optional, e.g. /images/members/firstname.jpg   url: optional personal page
+- name: Research Scholar 1
+  role: PhD
+  area: Remote Sensing · Land Use Change
+  since: 2024
+- name: Research Scholar 2
+  role: PhD
+  area: Coastal Hazards · Cyclone Risk
+  since: 2024
+- name: Research Scholar 3
+  role: PhD
+  area: Urban Geography · Spatial Planning
+  since: 2025
+- name: Research Scholar 4
+  role: PhD
+  area: GeoAI · Machine Learning
+  since: 2025
+- name: Research Scholar 5
+  role: PhD
+  area: Hydrology · Flood Mapping
+  since: 2026
+- name: Masters Student 1
+  role: Masters
+  area: GIS · Agricultural Geography
+  since: 2025
+- name: Masters Student 2
+  role: Masters
+  area: Population · Health Geography
+  since: 2025
+- name: Masters Student 3
+  role: Masters
+  area: Climate · Heatwaves
+  since: 2025
+- name: Masters Student 4
+  role: Masters
+  area: Forests · Biogeography
+  since: 2026
+- name: Project Fellow 1
+  role: Project staff
+  area: Google Earth Engine · Data Engineering
+  since: 2025
+- name: Project Fellow 2
+  role: Project staff
+  area: Field Surveys · Mapping
+  since: 2026
+- name: Intern 1
+  role: Intern
+  area: Cartography · Web Maps
+  since: 2026

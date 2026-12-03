@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-hidden="true"><rect width="600" height="400" fill="#e7f6ed"/>
+  <circle cx="480" cy="90" r="40" fill="#f6d46b" opacity=".8"/>
+  <g transform="translate(70 300)"><line x1="0" y1="0" x2="0" y2="-70" stroke="#6b4f2a" stroke-width="3"/><circle cx="0" cy="-70" r="32" fill="#219150"/></g><g transform="translate(130 292)"><line x1="0" y1="0" x2="0" y2="-90" stroke="#6b4f2a" stroke-width="3"/><circle cx="0" cy="-90" r="40" fill="#2aa35f"/></g><g transform="translate(200 298)"><line x1="0" y1="0" x2="0" y2="-60" stroke="#6b4f2a" stroke-width="3"/><circle cx="0" cy="-60" r="27" fill="#4cbf7c"/></g><g transform="translate(400 296)"><line x1="0" y1="0" x2="0" y2="-80" stroke="#6b4f2a" stroke-width="3"/><circle cx="0" cy="-80" r="36" fill="#219150"/></g><g transform="translate(470 290)"><line x1="0" y1="0" x2="0" y2="-100" stroke="#6b4f2a" stroke-width="3"/><circle cx="0" cy="-100" r="45" fill="#2aa35f"/></g><g transform="translate(540 300)"><line x1="0" y1="0" x2="0" y2="-64" stroke="#6b4f2a" stroke-width="3"/><circle cx="0" cy="-64" r="29" fill="#4cbf7c"/></g>
+  <path d="M0 300 Q75 285 150 300 T300 300 T450 300 T600 300 V400 H0 Z" fill="#1a5f7a" opacity=".85"/>
+  <path d="M0 330 Q75 315 150 330 T300 330 T450 330 T600 330" fill="none" stroke="#ffffff" stroke-width="2" opacity=".5"/>
+  <path d="M0 362 Q75 347 150 362 T300 362 T450 362 T600 362" fill="none" stroke="#ffffff" stroke-width="2" opacity=".35"/>
+</svg>

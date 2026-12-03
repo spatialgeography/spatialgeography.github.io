@@ -1,0 +1,59 @@
+---
+title: ""
+pagetitle: "Teaching & Resources · Spatial Geography Lab"
+description-meta: "Courses, practical manuals, video lectures and tutorials from the Spatial Geography Lab, Ravenshaw University."
+page-layout: custom
+---
+
+::: {.frame .page-main}
+
+```{=html}
+<section>
+  <div class="grid g2" style="align-items:center;gap:44px">
+    <div>
+      <h1 class="page">Teaching &amp; resources</h1>
+      <p class="lede" style="margin-top:12px">Courses taught by lab members in the Department of Geography, and open learning material on geography, GIS, remote sensing and spatial analysis.</p>
+    </div>
+    <img class="ill" src="images/illustrations/teaching.svg" alt="">
+  </div>
+</section>
+
+<section>
+  <h2>Courses</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Course</th><th>Programme</th><th>Semester</th><th>Material</th></tr></thead>
+    <tbody>
+    <tr><td><b>[Course title, e.g. Remote Sensing and GIS]</b></td><td>[M.A./M.Sc. Geography]</td><td>[Semester]</td><td>[Syllabus · Notes · Practical manual]</td></tr>
+    <tr><td><b>[Course title, e.g. Cartography and Map Projections]</b></td><td>[B.A./B.Sc. Geography (NEP)]</td><td>[Semester]</td><td>[Syllabus · Notes]</td></tr>
+    <tr><td><b>[Course title, e.g. Quantitative Techniques]</b></td><td>[Programme]</td><td>[Semester]</td><td>[Syllabus · Notes]</td></tr>
+    <tr><td><b>[Course title, e.g. Disaster Management]</b></td><td>[Programme]</td><td>[Semester]</td><td>[Syllabus · Notes]</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Open resources</h2>
+  <div class="card-grid">
+    <a href="https://www.youtube.com/@SpatialGeography"><b>YouTube lectures</b><span>Video lessons on geography, GIS, remote sensing and Google Earth Engine.</span></a>
+    <a href="https://github.com/spatialgeography"><b>Code &amp; notebooks</b><span>Scripts for Earth Engine, R and Python used in teaching and research.</span></a>
+    <div><b>[Practical manual]</b><span>[Step-by-step lab exercises in QGIS — link to be added.]</span></div>
+    <div><b>[Exam preparation]</b><span>[UGC-NET / SET / CUET-PG geography resources — link to be added.]</span></div>
+    <div><b>[Datasets for students]</b><span>[Sample datasets for practicals — link to be added.]</span></div>
+    <div><b>[Workshops]</b><span>[Upcoming and past training workshops — link to be added.]</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Software we use</h2>
+  <div class="grid g3" style="gap:0 28px">
+    <div class="list-row"><span class="d">GIS</span><span>QGIS, ArcGIS</span></div>
+    <div class="list-row"><span class="d">Cloud</span><span>Google Earth Engine</span></div>
+    <div class="list-row"><span class="d">Code</span><span>R (terra, sf), Python (geopandas, rasterio)</span></div>
+    <div class="list-row"><span class="d">Imagery</span><span>Landsat, Sentinel, MODIS, Bhuvan</span></div>
+    <div class="list-row"><span class="d">Field</span><span>GPS, mobile survey apps (KoboToolbox, ODK)</span></div>
+    <div class="list-row"><span class="d">Writing</span><span>Quarto, LaTeX, Zotero</span></div>
+  </div>
+</section>
+```
+
+:::

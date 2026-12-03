@@ -1,0 +1,27 @@
+---
+title: "[Story title: learning remote sensing as a Masters student]"
+author: "Alumnus 2"
+date: 2026-03-01
+image: /images/memories/workshop-1.svg
+description: "[One-line summary of the story]"
+---
+
+::: {.callout-note}
+This is a placeholder story. Replace the text below with a real first-person account.
+:::
+
+## How I started
+
+[How you came to the lab, what you knew before, and your first project.]
+
+## My dissertation
+
+[Your dissertation topic, study area, data and methods.]
+
+## What I learned
+
+[Skills, fieldwork experiences, mentorship and advice for new students.]
+
+## Where I am now
+
+[Your current position and how the lab helped you get there.]

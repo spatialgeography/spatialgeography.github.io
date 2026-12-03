@@ -1,0 +1,146 @@
+---
+title: ""
+pagetitle: "Spatial Geography Lab · Ravenshaw University"
+description-meta: "Spatial Geography Lab — Spatial Intelligence with Social Inference. Department of Geography, Ravenshaw University, Cuttack — remote sensing, GIS, GeoAI, climate hazards and regional studies."
+page-layout: custom
+listing:
+  - id: news-latest
+    contents: data/news.yml
+    template: _templates/news-latest.ejs
+    sort: false
+    max-items: 5
+  - id: life-photos
+    contents: data/photos.yml
+    template: _templates/life-photos.ejs
+    include: {home: true}
+    sort: false
+  - id: life-stories
+    contents: stories
+    template: _templates/stories.ejs
+    sort: "date desc"
+    max-items: 3
+  - id: selected-work
+    contents: data/publications.yml
+    template: _templates/pubs-selected.ejs
+    include: {selected: true}
+    sort: false
+---
+
+::: {.frame .page-main}
+
+```{=html}
+<section>
+  <div class="hero">
+    <div class="intro">
+      <h1>Spatial Intelligence with <em>Social Inference</em></h1>
+      <p class="sub">Spatial Geography Lab · Department of Geography, Ravenshaw University</p>
+      <p>We pair <b>spatial intelligence</b> — remote sensing, GIS and GeoAI — with <b>social inference</b> from census, surveys and fieldwork, to understand how landscapes, climate and societies change together.</p>
+      <p>The lab is led by <b>[PI Name]</b>. [One or two lines on the lab's focus, collaborations and achievements.]</p>
+      <a class="recruit" href="join.html">Openings for PhD scholars, dissertation students &amp; interns</a>
+      <div class="btns">
+        <a class="btn btn-primary" href="join.html">Join the lab</a>
+        <a class="btn btn-outline-primary" href="research.html">Our research</a>
+        <a class="btn btn-outline-primary" href="papers/index.html">Publications</a>
+      </div>
+    </div>
+    <figure>
+      <img src="images/illustrations/hero-map.svg" width="800" height="600" alt="Illustrated map with contour lines, a river, study sites, north arrow and scale bar">
+      <figcaption>[Replace with a lab map, study-area figure or group photo]</figcaption>
+    </figure>
+  </div>
+  <div class="stats">
+    <div><b>[0]</b><span>PhD scholars</span></div>
+    <div><b>[0]</b><span>Masters dissertations</span></div>
+    <div><b>[0]</b><span>Publications</span></div>
+    <div><b>[0]</b><span>Funded projects</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="vrule">
+    <div>
+      <h2>Research</h2>
+      <a class="trow" href="research.html#eo"><img src="images/illustrations/earth-observation.svg" alt=""><span><b>Earth Observation</b><span>Satellite imagery and Google Earth Engine for land, water and vegetation.</span></span></a>
+      <a class="trow" href="research.html#geoai"><img src="images/illustrations/geoai.svg" alt=""><span><b>GeoAI &amp; Spatial Data Science</b><span>Machine learning and spatial statistics for mapping and prediction.</span></span></a>
+      <a class="trow" href="research.html#hazards"><img src="images/illustrations/hazards.svg" alt=""><span><b>Climate &amp; Hazards</b><span>Cyclones, floods, heatwaves and disaster risk along the Odisha coast.</span></span></a>
+      <a class="trow" href="research.html#urban"><img src="images/illustrations/urban.svg" alt=""><span><b>Urban &amp; Regional Studies</b><span>Urban growth, settlements, population and regional development.</span></span></a>
+      <a class="trow" href="research.html#environment"><img src="images/illustrations/environment.svg" alt=""><span><b>Environment &amp; Resources</b><span>Wetlands, mangroves, forests, watersheds and agriculture.</span></span></a>
+      <p class="small" style="margin-top:10px"><a href="research.html">All research</a> &nbsp;·&nbsp; <a href="research.html#tools">Datasets &amp; tools</a></p>
+    </div>
+    <div>
+      <h2>Join &amp; learn</h2>
+      <a class="trow" href="join.html#phd"><img src="images/illustrations/students.svg" alt=""><span><b>PhD scholars</b><span>How admission works at Ravenshaw, and what we look for.</span></span></a>
+      <a class="trow" href="join.html#dissertation"><img src="images/illustrations/fieldwork.svg" alt=""><span><b>Dissertations &amp; internships</b><span>M.A./M.Sc. dissertations and short research internships.</span></span></a>
+      <a class="trow" href="teaching.html"><img src="images/illustrations/teaching.svg" alt=""><span><b>Teaching &amp; resources</b><span>Courses, practical manuals, video lectures and tutorials.</span></span></a>
+      <a class="trow" href="handbook/index.html"><img src="images/illustrations/handbook.svg" alt=""><span><b>Lab handbook</b><span>Week-one checklist, software, fieldwork safety and writing.</span></span></a>
+      <a class="trow" href="stories.html"><img src="images/illustrations/talk.svg" alt=""><span><b>Student stories</b><span>Members and alumni on their time in the lab.</span></span></a>
+      <p class="small" style="margin-top:10px"><a href="join.html">Open positions</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@SpatialGeography">YouTube channel</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="life">
+  <div class="head-row"><h2>Life in the lab</h2><span class="small"><a class="arrow" href="photos.html">All photos</a> &nbsp; <a class="arrow" href="stories.html">All stories</a></span></div>
+```
+
+::: {#life-photos}
+:::
+
+```{=html}
+  <h3 class="life-sub">In their words</h3>
+```
+
+::: {#life-stories}
+:::
+
+```{=html}
+</section>
+
+<section>
+  <div class="head-row"><h2>Selected work</h2><a class="arrow small" href="papers/index.html">All publications</a></div>
+```
+
+::: {#selected-work}
+:::
+
+```{=html}
+</section>
+```
+
+::: {.news-flyer}
+::: {.news-col}
+```{=html}
+<div class="head-row"><h2>Latest</h2><a class="arrow small" href="news.html">All news</a></div>
+```
+
+::: {#news-latest}
+:::
+:::
+
+```{=html}
+<div class="flyer-col">
+  <a class="flyer-card" href="https://www.youtube.com/@SpatialGeography">
+    <img src="images/illustrations/teaching.svg" alt="">
+    <b>Spatial Geography on YouTube</b>
+    <span>Lectures and tutorials on geography, GIS, remote sensing and Google Earth Engine.</span>
+  </a>
+  <div class="side-links">
+    <a href="news.html?type=award">Awards &amp; recognition</a>
+    <a href="news.html?type=event">Events &amp; workshops</a>
+    <a href="news.html?type=field">Fieldwork</a>
+    <a href="photos.html">Photos</a>
+  </div>
+</div>
+```
+:::
+
+```{=html}
+<section class="funders-row">
+  <div class="kicker">Supported by</div>
+  <div class="logos">
+    <span>[Funder 1]</span><span>[Funder 2]</span><span>[Funder 3]</span><span>[Funder 4]</span><span>[Partner 1]</span><span>[Partner 2]</span>
+  </div>
+</section>
+```
+
+:::

@@ -1,0 +1,29 @@
+---
+title: "Fieldwork & safety"
+subtitle: "Before, during and after a field visit"
+---
+
+::: {.callout-note}
+Draft — to be reviewed and updated by the lab lead. Follow university rules where they differ.
+:::
+
+## Before you go
+
+- Get approval from your supervisor and the department, with your plan, dates and route.
+- Never go alone. Share your itinerary and phone numbers with the lab.
+- Check the weather and IMD warnings — avoid coastal and riverine areas during cyclone and flood alerts.
+- Carry university ID, a permission letter, first aid, water, a charged phone and a power bank.
+- Prepare consent forms and questionnaires in Odia and English if you will survey people.
+
+## In the field
+
+- Introduce yourself and the purpose of the study; ask for consent before interviews or photographs.
+- Record GPS points, photos and notes consistently (date, time, location, observer).
+- Respect local customs, private property and protected areas; obtain forest or sanctuary permissions where needed.
+- Stop if conditions become unsafe.
+
+## After you return
+
+- Back up GPS data, photos and survey forms the same day.
+- Store personal information securely and anonymise it before analysis or sharing.
+- Write a short field report for the lab — [template link].
