@@ -9,15 +9,15 @@ website:
   title: "Spatial Geography Lab"
   site-url: https://spatialgeography.github.io
   description: "Spatial Intelligence with Social Inference. Spatial Geography Lab, Department of Geography, Ravenshaw University, Cuttack — remote sensing, GIS, GeoAI, climate hazards and regional studies for Odisha and beyond."
-  favicon: /images/brand/favicon.svg
-  image: /images/illustrations/hero-map.svg
+  favicon: /images/brand/favicon-32.png
+  image: /images/brand/logo-mark.png
   open-graph: true
   twitter-card:
     card-style: summary_large_image
   navbar:
     title: false
     logo: /images/brand/logo.svg
-    logo-alt: "Spatial Geography Lab"
+    logo-alt: "Spatial Geography Lab, Ravenshaw University"
     search: true
     collapse-below: lg
     right:
@@ -66,6 +66,7 @@ format:
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
         <meta name="theme-color" content="#1a5f7a">
+        <link rel="apple-touch-icon" sizes="180x180" href="/images/brand/apple-touch-icon.png">
         <script>
         // Follow the OS light/dark setting until someone uses the switch (see theme/toggle.html).
         try { if (!localStorage.getItem("lab-theme-chosen")) localStorage.setItem("quarto-color-scheme", window.matchMedia("(prefers-color-scheme: dark)").matches ? "alternate" : "default"); } catch (e) {}

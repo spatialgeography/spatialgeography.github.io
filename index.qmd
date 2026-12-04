@@ -69,7 +69,7 @@ listing:
     </div>
     <div>
       <h2>Join &amp; learn</h2>
-      <a class="trow" href="join.html#phd"><img src="images/illustrations/students.svg" alt=""><span><b>PhD scholars</b><span>How admission works at Ravenshaw, and what we look for.</span></span></a>
+      <a class="trow" href="join.html#phd"><img src="images/illustrations/students.svg" alt=""><span><b>PhD scholars</b><span>How admission works at Ravenshaw University, and what we look for.</span></span></a>
       <a class="trow" href="join.html#dissertation"><img src="images/illustrations/fieldwork.svg" alt=""><span><b>Dissertations &amp; internships</b><span>M.A./M.Sc. dissertations and short research internships.</span></span></a>
       <a class="trow" href="teaching.html"><img src="images/illustrations/teaching.svg" alt=""><span><b>Teaching &amp; resources</b><span>Courses, practical manuals, video lectures and tutorials.</span></span></a>
       <a class="trow" href="handbook/index.html"><img src="images/illustrations/handbook.svg" alt=""><span><b>Lab handbook</b><span>Week-one checklist, software, fieldwork safety and writing.</span></span></a>
